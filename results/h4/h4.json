@@ -1,0 +1,1138 @@
+{
+ "decision": {
+  "evaluated_as_confirmatory": true,
+  "n_referable_reject": 131,
+  "criterion": "upper limit of the paired difference (x_class - stratum) < 0, resampling duplicate components",
+  "met": false,
+  "note": null
+ },
+ "primary_reject": {
+  "stratum": "Reject",
+  "n_images": 216,
+  "n_referable": 131,
+  "missed_mondrian_pred": 0.015267175572519083,
+  "missed_mondrian_pred_x_class": 0.0,
+  "both_miss": 0,
+  "only_mondrian_pred_misses": 2,
+  "only_x_class_misses": 0,
+  "difference": -0.015267175572519083,
+  "n_clusters": 215,
+  "low": -0.03875968992248062,
+  "high": 0.0
+ },
+ "secondary_usable": {
+  "stratum": "Usable",
+  "n_images": 1149,
+  "n_referable": 532,
+  "missed_mondrian_pred": 0.0018796992481203006,
+  "missed_mondrian_pred_x_class": 0.0,
+  "both_miss": 0,
+  "only_mondrian_pred_misses": 1,
+  "only_x_class_misses": 0,
+  "difference": -0.0018796992481203006,
+  "n_clusters": 1091,
+  "low": -0.005791785844977334,
+  "high": 0.0
+ },
+ "sets": [
+  {
+   "variant": "mondrian_pred",
+   "subset": "all",
+   "n": 3662,
+   "coverage": 0.8902239213544512,
+   "mean_size": 0.9852539595849262,
+   "empty": 0.015838339705079193,
+   "full": 0.0010922992900054614,
+   "coverage_low": 0.8791175112194314,
+   "coverage_high": 0.9013869297996282
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "class_0",
+   "n": 2175,
+   "coverage": 0.8202298850574713,
+   "mean_size": 0.9774712643678161,
+   "empty": 0.022988505747126436,
+   "full": 0.0004597701149425287,
+   "coverage_low": 0.8027137561556361,
+   "coverage_high": 0.8376753889371374
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "class_1",
+   "n": 1487,
+   "coverage": 0.9926025554808339,
+   "mean_size": 0.9966375252185609,
+   "empty": 0.005379959650302623,
+   "full": 0.0020174848688634837,
+   "coverage_low": 0.9882594656691115,
+   "coverage_high": 0.9966511501835769
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Good",
+   "n": 2297,
+   "coverage": 0.9103178058336961,
+   "mean_size": 0.9843273835437527,
+   "empty": 0.01567261645624728,
+   "full": 0.0,
+   "coverage_low": 0.8972241231383301,
+   "coverage_high": 0.9225389951782498
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Good_class_0",
+   "n": 1473,
+   "coverage": 0.8628649015614392,
+   "mean_size": 0.978275627970129,
+   "empty": 0.02172437202987101,
+   "full": 0.0,
+   "coverage_low": 0.8430845027182162,
+   "coverage_high": 0.8814036138564441
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Good_class_1",
+   "n": 824,
+   "coverage": 0.9951456310679612,
+   "mean_size": 0.9951456310679612,
+   "empty": 0.0048543689320388345,
+   "full": 0.0,
+   "coverage_low": 0.990086741016109,
+   "coverage_high": 0.9988249118683902
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Reject",
+   "n": 216,
+   "coverage": 0.9259259259259259,
+   "mean_size": 1.0185185185185186,
+   "empty": 0.0,
+   "full": 0.018518518518518517,
+   "coverage_low": 0.8909090909090909,
+   "coverage_high": 0.9587155963302753
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Reject_class_0",
+   "n": 85,
+   "coverage": 0.8352941176470589,
+   "mean_size": 1.011764705882353,
+   "empty": 0.0,
+   "full": 0.011764705882352941,
+   "coverage_low": 0.7524133663366338,
+   "coverage_high": 0.9104713772907612
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Reject_class_1",
+   "n": 131,
+   "coverage": 0.9847328244274809,
+   "mean_size": 1.0229007633587786,
+   "empty": 0.0,
+   "full": 0.022900763358778626,
+   "coverage_low": 0.9633010658391797,
+   "coverage_high": 1.0
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Usable",
+   "n": 1149,
+   "coverage": 0.8433420365535248,
+   "mean_size": 0.9808529155787642,
+   "empty": 0.019147084421235857,
+   "full": 0.0,
+   "coverage_low": 0.8204469151196083,
+   "coverage_high": 0.8643085820754359
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Usable_class_0",
+   "n": 617,
+   "coverage": 0.7163695299837926,
+   "mean_size": 0.9708265802269044,
+   "empty": 0.029173419773095625,
+   "full": 0.0,
+   "coverage_low": 0.6790479013781994,
+   "coverage_high": 0.7529230290120104
+  },
+  {
+   "variant": "mondrian_pred",
+   "subset": "group_Usable_class_1",
+   "n": 532,
+   "coverage": 0.9906015037593985,
+   "mean_size": 0.9924812030075187,
+   "empty": 0.007518796992481203,
+   "full": 0.0,
+   "coverage_low": 0.9818173538665342,
+   "coverage_high": 0.99812382739212
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "all",
+   "n": 3662,
+   "coverage": 0.8705625341343528,
+   "mean_size": 1.0286728563626433,
+   "empty": 0.0,
+   "full": 0.028672856362643363,
+   "coverage_low": 0.8591319870910388,
+   "coverage_high": 0.882143295534253
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "class_0",
+   "n": 2175,
+   "coverage": 0.7820689655172414,
+   "mean_size": 1.047816091954023,
+   "empty": 0.0,
+   "full": 0.04781609195402299,
+   "coverage_low": 0.76395487792271,
+   "coverage_high": 0.8005441670535037
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "class_1",
+   "n": 1487,
+   "coverage": 1.0,
+   "mean_size": 1.0006724949562877,
+   "empty": 0.0,
+   "full": 0.0006724949562878278,
+   "coverage_low": 1.0,
+   "coverage_high": 1.0
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Good",
+   "n": 2297,
+   "coverage": 0.892468437091859,
+   "mean_size": 1.0309098824553766,
+   "empty": 0.0,
+   "full": 0.03090988245537658,
+   "coverage_low": 0.8785668948414923,
+   "coverage_high": 0.9056538202417778
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Good_class_0",
+   "n": 1473,
+   "coverage": 0.8323150033944331,
+   "mean_size": 1.0482009504412764,
+   "empty": 0.0,
+   "full": 0.048200950441276307,
+   "coverage_low": 0.8117798454811787,
+   "coverage_high": 0.8521985954211588
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Good_class_1",
+   "n": 824,
+   "coverage": 1.0,
+   "mean_size": 1.0,
+   "empty": 0.0,
+   "full": 0.0,
+   "coverage_low": 1.0,
+   "coverage_high": 1.0
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Reject",
+   "n": 216,
+   "coverage": 0.9120370370370371,
+   "mean_size": 1.0277777777777777,
+   "empty": 0.0,
+   "full": 0.027777777777777776,
+   "coverage_low": 0.8739120642381512,
+   "coverage_high": 0.9485003609963498
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Reject_class_0",
+   "n": 85,
+   "coverage": 0.7764705882352941,
+   "mean_size": 1.0588235294117647,
+   "empty": 0.0,
+   "full": 0.058823529411764705,
+   "coverage_low": 0.6842105263157895,
+   "coverage_high": 0.8658536585365854
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Reject_class_1",
+   "n": 131,
+   "coverage": 1.0,
+   "mean_size": 1.0076335877862594,
+   "empty": 0.0,
+   "full": 0.007633587786259542,
+   "coverage_low": 1.0,
+   "coverage_high": 1.0
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Usable",
+   "n": 1149,
+   "coverage": 0.8189730200174065,
+   "mean_size": 1.0243690165361183,
+   "empty": 0.0,
+   "full": 0.024369016536118365,
+   "coverage_low": 0.7950192508048206,
+   "coverage_high": 0.841463966949452
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Usable_class_0",
+   "n": 617,
+   "coverage": 0.6628849270664505,
+   "mean_size": 1.0453808752025933,
+   "empty": 0.0,
+   "full": 0.04538087520259319,
+   "coverage_low": 0.6231140124297501,
+   "coverage_high": 0.6993604694855842
+  },
+  {
+   "variant": "mondrian_pred_x_class",
+   "subset": "group_Usable_class_1",
+   "n": 532,
+   "coverage": 1.0,
+   "mean_size": 1.0,
+   "empty": 0.0,
+   "full": 0.0,
+   "coverage_low": 1.0,
+   "coverage_high": 1.0
+  }
+ ],
+ "counts": [
+  {
+   "stratum": "Good",
+   "n_images": 2297,
+   "n_referable": 824,
+   "n_class_0": 1473
+  },
+  {
+   "stratum": "Usable",
+   "n_images": 1149,
+   "n_referable": 532,
+   "n_class_0": 617
+  },
+  {
+   "stratum": "Reject",
+   "n_images": 216,
+   "n_referable": 131,
+   "n_class_0": 85
+  }
+ ],
+ "n_clusters": 3501,
+ "local_recalibration": {
+  "n_calibration": 1831,
+  "n_evaluation": 1831,
+  "calibration_cells": [
+   {
+    "stratum": "Good",
+    "class": 0,
+    "n": 726,
+    "threshold_x_class": 0.9266454479016855
+   },
+   {
+    "stratum": "Good",
+    "class": 1,
+    "n": 391,
+    "threshold_x_class": 0.02271587436978384
+   },
+   {
+    "stratum": "Usable",
+    "class": 0,
+    "n": 312,
+    "threshold_x_class": 0.9885852339563275
+   },
+   {
+    "stratum": "Usable",
+    "class": 1,
+    "n": 283,
+    "threshold_x_class": 0.02892046566691653
+   },
+   {
+    "stratum": "Reject",
+    "class": 0,
+    "n": 53,
+    "threshold_x_class": 0.9569014174895484
+   },
+   {
+    "stratum": "Reject",
+    "class": 1,
+    "n": 66,
+    "threshold_x_class": 0.1496642187479944
+   }
+  ],
+  "calibration_strata": [
+   {
+    "stratum": "Good",
+    "n": 1117,
+    "threshold": 0.1891579158381369
+   },
+   {
+    "stratum": "Usable",
+    "n": 595,
+    "threshold": 0.9300973987283545
+   },
+   {
+    "stratum": "Reject",
+    "n": 119,
+    "threshold": 0.45062751368608733
+   }
+  ],
+  "paired": [
+   {
+    "stratum": "Reject",
+    "n_images": 97,
+    "n_referable": 65,
+    "missed_mondrian_pred": 0.015384615384615385,
+    "missed_mondrian_pred_x_class": 0.09230769230769231,
+    "both_miss": 1,
+    "only_mondrian_pred_misses": 0,
+    "only_x_class_misses": 5,
+    "difference": 0.07692307692307693,
+    "n_clusters": 97,
+    "low": 0.016129032258064516,
+    "high": 0.1492537313432836
+   },
+   {
+    "stratum": "Usable",
+    "n_images": 554,
+    "n_referable": 249,
+    "missed_mondrian_pred": 0.0,
+    "missed_mondrian_pred_x_class": 0.10441767068273092,
+    "both_miss": 0,
+    "only_mondrian_pred_misses": 0,
+    "only_x_class_misses": 26,
+    "difference": 0.10441767068273092,
+    "n_clusters": 523,
+    "low": 0.06666015625,
+    "high": 0.1447458720330237
+   }
+  ],
+  "sets": [
+   {
+    "variant": "mondrian_pred",
+    "subset": "all",
+    "n": 1831,
+    "coverage": 0.900600764609503,
+    "mean_size": 1.0371381758601856,
+    "empty": 0.02239213544511196,
+    "full": 0.05953031130529765,
+    "coverage_low": 0.8865570158619069,
+    "coverage_high": 0.9143339596402744
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "class_0",
+    "n": 1084,
+    "coverage": 0.8376383763837638,
+    "mean_size": 1.0562730627306274,
+    "empty": 0.033210332103321034,
+    "full": 0.08948339483394833,
+    "coverage_low": 0.8148854518018818,
+    "coverage_high": 0.8594364853005704
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "class_1",
+    "n": 747,
+    "coverage": 0.9919678714859438,
+    "mean_size": 1.0093708165997322,
+    "empty": 0.006693440428380187,
+    "full": 0.01606425702811245,
+    "coverage_low": 0.9850736115341658,
+    "coverage_high": 0.997385791343917
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Good",
+    "n": 1180,
+    "coverage": 0.8974576271186441,
+    "mean_size": 0.9652542372881356,
+    "empty": 0.03474576271186441,
+    "full": 0.0,
+    "coverage_low": 0.8793822453614938,
+    "coverage_high": 0.9145871380236378
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Good_class_0",
+    "n": 747,
+    "coverage": 0.8447121820615796,
+    "mean_size": 0.9518072289156626,
+    "empty": 0.04819277108433735,
+    "full": 0.0,
+    "coverage_low": 0.8177953707418659,
+    "coverage_high": 0.8708377234993614
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Good_class_1",
+    "n": 433,
+    "coverage": 0.9884526558891455,
+    "mean_size": 0.9884526558891455,
+    "empty": 0.011547344110854504,
+    "full": 0.0,
+    "coverage_low": 0.9776268222062294,
+    "coverage_high": 0.9976745534991636
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Reject",
+    "n": 97,
+    "coverage": 0.9381443298969072,
+    "mean_size": 1.0,
+    "empty": 0.0,
+    "full": 0.0,
+    "coverage_low": 0.8877551020408163,
+    "coverage_high": 0.9801980198019802
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Reject_class_0",
+    "n": 32,
+    "coverage": 0.84375,
+    "mean_size": 1.0,
+    "empty": 0.0,
+    "full": 0.0,
+    "coverage_low": 0.7083079268292684,
+    "coverage_high": 0.9629629629629629
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Reject_class_1",
+    "n": 65,
+    "coverage": 0.9846153846153847,
+    "mean_size": 1.0,
+    "empty": 0.0,
+    "full": 0.0,
+    "coverage_low": 0.95,
+    "coverage_high": 1.0
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Usable",
+    "n": 554,
+    "coverage": 0.9007220216606499,
+    "mean_size": 1.1967509025270757,
+    "empty": 0.0,
+    "full": 0.1967509025270758,
+    "coverage_low": 0.8741131562834838,
+    "coverage_high": 0.9249168088737201
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Usable_class_0",
+    "n": 305,
+    "coverage": 0.819672131147541,
+    "mean_size": 1.318032786885246,
+    "empty": 0.0,
+    "full": 0.3180327868852459,
+    "coverage_low": 0.7752361825361082,
+    "coverage_high": 0.8625044014084507
+   },
+   {
+    "variant": "mondrian_pred",
+    "subset": "group_Usable_class_1",
+    "n": 249,
+    "coverage": 1.0,
+    "mean_size": 1.0481927710843373,
+    "empty": 0.0,
+    "full": 0.04819277108433735,
+    "coverage_low": 1.0,
+    "coverage_high": 1.0
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "all",
+    "n": 1831,
+    "coverage": 0.908793009284544,
+    "mean_size": 1.0021845985800109,
+    "empty": 0.024576734025122882,
+    "full": 0.026761332605133806,
+    "coverage_low": 0.8947945205479452,
+    "coverage_high": 0.9219372726534455
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "class_0",
+    "n": 1084,
+    "coverage": 0.9040590405904059,
+    "mean_size": 0.9916974169741697,
+    "empty": 0.02214022140221402,
+    "full": 0.013837638376383764,
+    "coverage_low": 0.8853039741771007,
+    "coverage_high": 0.9224302902653659
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "class_1",
+    "n": 747,
+    "coverage": 0.9156626506024096,
+    "mean_size": 1.0174029451137885,
+    "empty": 0.028112449799196786,
+    "full": 0.04551539491298527,
+    "coverage_low": 0.8950810424530524,
+    "coverage_high": 0.9364275500263649
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Good",
+    "n": 1180,
+    "coverage": 0.9135593220338983,
+    "mean_size": 0.961864406779661,
+    "empty": 0.038135593220338986,
+    "full": 0.0,
+    "coverage_low": 0.8968686854707005,
+    "coverage_high": 0.9303111804977432
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Good_class_0",
+    "n": 747,
+    "coverage": 0.9049531459170014,
+    "mean_size": 0.9678714859437751,
+    "empty": 0.0321285140562249,
+    "full": 0.0,
+    "coverage_low": 0.8828294356084962,
+    "coverage_high": 0.9257871138295667
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Good_class_1",
+    "n": 433,
+    "coverage": 0.9284064665127021,
+    "mean_size": 0.9515011547344111,
+    "empty": 0.04849884526558892,
+    "full": 0.0,
+    "coverage_low": 0.9037977397899298,
+    "coverage_high": 0.9521750747606041
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Reject",
+    "n": 97,
+    "coverage": 0.8969072164948454,
+    "mean_size": 1.041237113402062,
+    "empty": 0.0,
+    "full": 0.041237113402061855,
+    "coverage_low": 0.8333333333333334,
+    "coverage_high": 0.9529411764705882
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Reject_class_0",
+    "n": 32,
+    "coverage": 0.875,
+    "mean_size": 1.03125,
+    "empty": 0.0,
+    "full": 0.03125,
+    "coverage_low": 0.75,
+    "coverage_high": 0.9722222222222222
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Reject_class_1",
+    "n": 65,
+    "coverage": 0.9076923076923077,
+    "mean_size": 1.0461538461538462,
+    "empty": 0.0,
+    "full": 0.046153846153846156,
+    "coverage_low": 0.8360594568142893,
+    "coverage_high": 0.9696969696969697
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Usable",
+    "n": 554,
+    "coverage": 0.9007220216606499,
+    "mean_size": 1.0812274368231047,
+    "empty": 0.0,
+    "full": 0.0812274368231047,
+    "coverage_low": 0.8747613077599401,
+    "coverage_high": 0.9251853475518322
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Usable_class_0",
+    "n": 305,
+    "coverage": 0.9049180327868852,
+    "mean_size": 1.0459016393442624,
+    "empty": 0.0,
+    "full": 0.04590163934426229,
+    "coverage_low": 0.8711837831453375,
+    "coverage_high": 0.9364589712186161
+   },
+   {
+    "variant": "mondrian_pred_x_class",
+    "subset": "group_Usable_class_1",
+    "n": 249,
+    "coverage": 0.8955823293172691,
+    "mean_size": 1.1244979919678715,
+    "empty": 0.0,
+    "full": 0.12449799196787148,
+    "coverage_low": 0.8559557339341877,
+    "coverage_high": 0.9351202619110291
+   }
+  ]
+ },
+ "sensitivity_by_image": {
+  "primary_reject": {
+   "stratum": "Reject",
+   "n_images": 216,
+   "n_referable": 131,
+   "missed_mondrian_pred": 0.015267175572519083,
+   "missed_mondrian_pred_x_class": 0.0,
+   "both_miss": 0,
+   "only_mondrian_pred_misses": 2,
+   "only_x_class_misses": 0,
+   "difference": -0.015267175572519083,
+   "n_clusters": 216,
+   "low": -0.03876726017441859,
+   "high": 0.0
+  },
+  "secondary_usable": {
+   "stratum": "Usable",
+   "n_images": 1149,
+   "n_referable": 532,
+   "missed_mondrian_pred": 0.0018796992481203006,
+   "missed_mondrian_pred_x_class": 0.0,
+   "both_miss": 0,
+   "only_mondrian_pred_misses": 1,
+   "only_x_class_misses": 0,
+   "difference": -0.0018796992481203006,
+   "n_clusters": 1149,
+   "low": -0.005940594059405941,
+   "high": 0.0
+  },
+  "local_recalibration": {
+   "n_calibration": 1831,
+   "n_evaluation": 1831,
+   "calibration_cells": [
+    {
+     "stratum": "Good",
+     "class": 0,
+     "n": 780,
+     "threshold_x_class": 0.9261797521879742
+    },
+    {
+     "stratum": "Good",
+     "class": 1,
+     "n": 396,
+     "threshold_x_class": 0.016981188819006787
+    },
+    {
+     "stratum": "Usable",
+     "class": 0,
+     "n": 298,
+     "threshold_x_class": 0.9821642412255986
+    },
+    {
+     "stratum": "Usable",
+     "class": 1,
+     "n": 256,
+     "threshold_x_class": 0.024323280009145187
+    },
+    {
+     "stratum": "Reject",
+     "class": 0,
+     "n": 46,
+     "threshold_x_class": 0.9912817848212028
+    },
+    {
+     "stratum": "Reject",
+     "class": 1,
+     "n": 55,
+     "threshold_x_class": 0.16750837683085673
+    }
+   ],
+   "calibration_strata": [
+    {
+     "stratum": "Good",
+     "n": 1176,
+     "threshold": 0.25495699021571616
+    },
+    {
+     "stratum": "Usable",
+     "n": 554,
+     "threshold": 0.913261162219591
+    },
+    {
+     "stratum": "Reject",
+     "n": 101,
+     "threshold": 0.4358747042743175
+    }
+   ],
+   "paired": [
+    {
+     "stratum": "Reject",
+     "n_images": 115,
+     "n_referable": 76,
+     "missed_mondrian_pred": 0.02631578947368421,
+     "missed_mondrian_pred_x_class": 0.06578947368421052,
+     "both_miss": 2,
+     "only_mondrian_pred_misses": 0,
+     "only_x_class_misses": 3,
+     "difference": 0.039473684210526314,
+     "n_clusters": 115,
+     "low": 0.0,
+     "high": 0.08571428571428572
+    },
+    {
+     "stratum": "Usable",
+     "n_images": 595,
+     "n_referable": 276,
+     "missed_mondrian_pred": 0.0,
+     "missed_mondrian_pred_x_class": 0.13043478260869565,
+     "both_miss": 0,
+     "only_mondrian_pred_misses": 0,
+     "only_x_class_misses": 36,
+     "difference": 0.13043478260869565,
+     "n_clusters": 595,
+     "low": 0.09440052700922266,
+     "high": 0.17182264819587628
+    }
+   ],
+   "sets": [
+    {
+     "variant": "mondrian_pred",
+     "subset": "all",
+     "n": 1831,
+     "coverage": 0.906608410704533,
+     "mean_size": 1.040415073730202,
+     "empty": 0.010376843255051884,
+     "full": 0.05079191698525396,
+     "coverage_low": 0.892408519934462,
+     "coverage_high": 0.9191698525395958
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "class_0",
+     "n": 1051,
+     "coverage": 0.8439581351094196,
+     "mean_size": 1.066603235014272,
+     "empty": 0.013320647002854425,
+     "full": 0.07992388201712655,
+     "coverage_low": 0.8208633381866731,
+     "coverage_high": 0.8652955390384394
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "class_1",
+     "n": 780,
+     "coverage": 0.9910256410256411,
+     "mean_size": 1.005128205128205,
+     "empty": 0.00641025641025641,
+     "full": 0.011538461538461539,
+     "coverage_low": 0.9844140605157554,
+     "coverage_high": 0.9973579920739762
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Good",
+     "n": 1121,
+     "coverage": 0.9170383586083853,
+     "mean_size": 0.9857270294380018,
+     "empty": 0.014272970561998216,
+     "full": 0.0,
+     "coverage_low": 0.9002581029975575,
+     "coverage_high": 0.9329662700610787
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Good_class_0",
+     "n": 693,
+     "coverage": 0.8701298701298701,
+     "mean_size": 0.9812409812409812,
+     "empty": 0.01875901875901876,
+     "full": 0.0,
+     "coverage_low": 0.8442851288056207,
+     "coverage_high": 0.8939614845236903
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Good_class_1",
+     "n": 428,
+     "coverage": 0.9929906542056075,
+     "mean_size": 0.9929906542056075,
+     "empty": 0.007009345794392523,
+     "full": 0.0,
+     "coverage_low": 0.9841986455981941,
+     "coverage_high": 1.0
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Reject",
+     "n": 115,
+     "coverage": 0.9130434782608695,
+     "mean_size": 0.9739130434782609,
+     "empty": 0.02608695652173913,
+     "full": 0.0,
+     "coverage_low": 0.8571428571428571,
+     "coverage_high": 0.9604018866453574
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Reject_class_0",
+     "n": 39,
+     "coverage": 0.8461538461538461,
+     "mean_size": 0.9743589743589743,
+     "empty": 0.02564102564102564,
+     "full": 0.0,
+     "coverage_low": 0.718729967948718,
+     "coverage_high": 0.95
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Reject_class_1",
+     "n": 76,
+     "coverage": 0.9473684210526315,
+     "mean_size": 0.9736842105263158,
+     "empty": 0.02631578947368421,
+     "full": 0.0,
+     "coverage_low": 0.8941176470588236,
+     "coverage_high": 0.9880987394957983
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Usable",
+     "n": 595,
+     "coverage": 0.8857142857142857,
+     "mean_size": 1.1563025210084035,
+     "empty": 0.0,
+     "full": 0.15630252100840336,
+     "coverage_low": 0.8596422697368421,
+     "coverage_high": 0.9105008885717084
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Usable_class_0",
+     "n": 319,
+     "coverage": 0.786833855799373,
+     "mean_size": 1.2633228840125392,
+     "empty": 0.0,
+     "full": 0.26332288401253917,
+     "coverage_low": 0.7382510386705018,
+     "coverage_high": 0.8295902443164138
+    },
+    {
+     "variant": "mondrian_pred",
+     "subset": "group_Usable_class_1",
+     "n": 276,
+     "coverage": 1.0,
+     "mean_size": 1.0326086956521738,
+     "empty": 0.0,
+     "full": 0.03260869565217391,
+     "coverage_low": 1.0,
+     "coverage_high": 1.0
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "all",
+     "n": 1831,
+     "coverage": 0.892408519934462,
+     "mean_size": 0.9874385581649372,
+     "empty": 0.03440742763517204,
+     "full": 0.02184598580010923,
+     "coverage_low": 0.8771163298743856,
+     "coverage_high": 0.906608410704533
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "class_0",
+     "n": 1051,
+     "coverage": 0.8962892483349191,
+     "mean_size": 0.9809705042816366,
+     "empty": 0.023786869647954328,
+     "full": 0.004757373929590866,
+     "coverage_low": 0.8777435254042654,
+     "coverage_high": 0.9152884123033688
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "class_1",
+     "n": 780,
+     "coverage": 0.8871794871794871,
+     "mean_size": 0.9961538461538462,
+     "empty": 0.04871794871794872,
+     "full": 0.04487179487179487,
+     "coverage_low": 0.8637485672242875,
+     "coverage_high": 0.9089710608213246
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Good",
+     "n": 1121,
+     "coverage": 0.8991971454058876,
+     "mean_size": 0.943800178412132,
+     "empty": 0.056199821587867974,
+     "full": 0.0,
+     "coverage_low": 0.8810161522855378,
+     "coverage_high": 0.9167397615015803
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Good_class_0",
+     "n": 693,
+     "coverage": 0.9047619047619048,
+     "mean_size": 0.963924963924964,
+     "empty": 0.03607503607503607,
+     "full": 0.0,
+     "coverage_low": 0.8826875349878709,
+     "coverage_high": 0.925708550667766
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Good_class_1",
+     "n": 428,
+     "coverage": 0.8901869158878505,
+     "mean_size": 0.9112149532710281,
+     "empty": 0.08878504672897196,
+     "full": 0.0,
+     "coverage_low": 0.8597237637193242,
+     "coverage_high": 0.9194365690589031
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Reject",
+     "n": 115,
+     "coverage": 0.9478260869565217,
+     "mean_size": 1.208695652173913,
+     "empty": 0.0,
+     "full": 0.20869565217391303,
+     "coverage_low": 0.9047619047619048,
+     "coverage_high": 0.9838741935483871
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Reject_class_0",
+     "n": 39,
+     "coverage": 0.9743589743589743,
+     "mean_size": 1.0512820512820513,
+     "empty": 0.0,
+     "full": 0.05128205128205128,
+     "coverage_low": 0.9148784194528875,
+     "coverage_high": 1.0
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Reject_class_1",
+     "n": 76,
+     "coverage": 0.9342105263157895,
+     "mean_size": 1.2894736842105263,
+     "empty": 0.0,
+     "full": 0.2894736842105263,
+     "coverage_low": 0.875,
+     "coverage_high": 0.9852941176470589
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Usable",
+     "n": 595,
+     "coverage": 0.8689075630252101,
+     "mean_size": 1.026890756302521,
+     "empty": 0.0,
+     "full": 0.02689075630252101,
+     "coverage_low": 0.8402613248569315,
+     "coverage_high": 0.8963109081471903
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Usable_class_0",
+     "n": 319,
+     "coverage": 0.8683385579937304,
+     "mean_size": 1.0094043887147335,
+     "empty": 0.0,
+     "full": 0.009404388714733543,
+     "coverage_low": 0.8271587149108763,
+     "coverage_high": 0.9039932198044779
+    },
+    {
+     "variant": "mondrian_pred_x_class",
+     "subset": "group_Usable_class_1",
+     "n": 276,
+     "coverage": 0.8695652173913043,
+     "mean_size": 1.0471014492753623,
+     "empty": 0.0,
+     "full": 0.04710144927536232,
+     "coverage_low": 0.8260869565217391,
+     "coverage_high": 0.909722848977136
+    }
+   ]
+  }
+ },
+ "checks": {
+  "calib_C_max_abs_p_diff": 0.0,
+  "calib_C_predicted_stratum_mismatches": 0,
+  "thresholds_from_saved_predictions_equal_json": true,
+  "temperature_c": 1.0973075307141023,
+  "runs_c": [
+   "<outputs>/runs/p1_core/regime_c_member0_seed20261107/20261111_000928_becc1afb_regime_c_member0_seed20261107",
+   "<outputs>/runs/p1_core/regime_c_member1_seed31415926/20261111_114529_b2d6487f_train_regime_c_member1_10",
+   "<outputs>/runs/p1_core/regime_c_member2_seed27182818/20261111_125602_b2d6487f_train_regime_c_member2_11",
+   "<outputs>/runs/p1_core/regime_c_member3_seed16180339/20261111_140823_b2d6487f_train_regime_c_member3_10",
+   "<outputs>/runs/p1_core/regime_c_member4_seed14142135/20261111_160807_b2d6487f_regime_c_member4_seed14142135"
+  ]
+ },
+ "crop_status_by_predicted_stratum": [
+  {
+   "predicted_stratum": "Good",
+   "status": "circle",
+   "n": 2260
+  },
+  {
+   "predicted_stratum": "Good",
+   "status": "fallback_bbox",
+   "n": 37
+  },
+  {
+   "predicted_stratum": "Reject",
+   "status": "circle",
+   "n": 210
+  },
+  {
+   "predicted_stratum": "Reject",
+   "status": "fallback_bbox",
+   "n": 6
+  },
+  {
+   "predicted_stratum": "Usable",
+   "status": "circle",
+   "n": 1091
+  },
+  {
+   "predicted_stratum": "Usable",
+   "status": "fallback_bbox",
+   "n": 58
+  }
+ ],
+ "n_images": 3662,
+ "n_referable": 1487,
+ "grades": {
+  "0": 1805,
+  "1": 370,
+  "2": 999,
+  "3": 193,
+  "4": 295
+ },
+ "thresholds_used": {
+  "mondrian_pred": {
+   "Good": 0.26686868326253654,
+   "Reject": 0.5890430007902903,
+   "Usable": 0.33370716689656765
+  },
+  "mondrian_pred_x_class": {
+   "Good|0": 0.13675421908292962,
+   "Good|1": 0.9198726089726545,
+   "Reject|0": 0.2894916436027202,
+   "Reject|1": 0.8490338644730007,
+   "Usable|0": 0.166381075606435,
+   "Usable|1": 0.8812285019261337
+  }
+ },
+ "rehearsal": 0,
+ "n_boot": 2000,
+ "seed": 20261112,
+ "seconds": 175.3,
+ "commit": "453229f4986ebeced3ab33849e9d44dfcccdd129"
+}

@@ -1,0 +1,22 @@
+analysis_status,source,predicted_stratum,n,total,fraction
+added after test opening; exploratory,test Good degraded at none,Good,4847,4918,0.9855632370882472
+added after test opening; exploratory,test Good degraded at none,Usable,70,4918,0.014233428222854819
+added after test opening; exploratory,test Good degraded at none,Reject,1,4918,0.00020333468889792598
+added after test opening; exploratory,test Good degraded at mild,Good,4013,4918,0.815982106547377
+added after test opening; exploratory,test Good degraded at mild,Usable,894,4918,0.18178121187474583
+added after test opening; exploratory,test Good degraded at mild,Reject,11,4918,0.0022366815778771857
+added after test opening; exploratory,test Good degraded at moderate,Good,2313,4918,0.4703131354209028
+added after test opening; exploratory,test Good degraded at moderate,Usable,2332,4918,0.4741764945099634
+added after test opening; exploratory,test Good degraded at moderate,Reject,273,4918,0.05551037006913379
+added after test opening; exploratory,test Good degraded at severe,Good,506,4918,0.10288735258235054
+added after test opening; exploratory,test Good degraded at severe,Usable,885,4918,0.1799511996746645
+added after test opening; exploratory,test Good degraded at severe,Reject,3527,4918,0.717161447742985
+added after test opening; exploratory,test real EyeQ Good,Good,4847,4918,0.9855632370882472
+added after test opening; exploratory,test real EyeQ Good,Usable,70,4918,0.014233428222854819
+added after test opening; exploratory,test real EyeQ Good,Reject,1,4918,0.00020333468889792598
+added after test opening; exploratory,test real EyeQ Usable,Good,346,1893,0.18277865821447437
+added after test opening; exploratory,test real EyeQ Usable,Usable,1445,1893,0.7633386159535129
+added after test opening; exploratory,test real EyeQ Usable,Reject,102,1893,0.05388272583201268
+added after test opening; exploratory,test real EyeQ Reject,Good,18,1645,0.01094224924012158
+added after test opening; exploratory,test real EyeQ Reject,Usable,204,1645,0.12401215805471125
+added after test opening; exploratory,test real EyeQ Reject,Reject,1423,1645,0.8650455927051671

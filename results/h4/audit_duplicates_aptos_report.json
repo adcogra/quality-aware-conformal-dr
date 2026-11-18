@@ -1,0 +1,67 @@
+{
+ "thresholds": {
+  "min_cells": 14,
+  "min_inliers": 20,
+  "strict_cells": 16,
+  "max_images": 12,
+  "neighbours": 20
+ },
+ "bank": {
+  "eyepacs_train": 53154,
+  "aptos": 3662
+ },
+ "candidate_pairs": {
+  "aptos_eyepacs_train": 89120,
+  "aptos_aptos": 63827
+ },
+ "confirmed_pairs": {
+  "aptos_aptos": 170
+ },
+ "aptos_eyepacs_train_links": 0,
+ "components_before_rule": {
+  "with_2_or_more_images": 153,
+  "largest": 4,
+  "sizes": {
+   "2": 146,
+   "3": 6,
+   "4": 1
+  }
+ },
+ "components": {
+  "total_clusters": 3501,
+  "with_2_or_more_images": 153,
+  "images_in_them": 314,
+  "largest": 4,
+  "sizes": {
+   "2": 146,
+   "3": 6,
+   "4": 1
+  }
+ },
+ "rule_affected": [],
+ "sensitivity": [
+  {
+   "min_cells": 12,
+   "pairs_aptos_aptos": 174,
+   "pairs_aptos_eyepacs_train": 0,
+   "components_2plus": 157,
+   "largest": 4
+  },
+  {
+   "min_cells": 14,
+   "pairs_aptos_aptos": 170,
+   "pairs_aptos_eyepacs_train": 0,
+   "components_2plus": 153,
+   "largest": 4
+  },
+  {
+   "min_cells": 16,
+   "pairs_aptos_aptos": 163,
+   "pairs_aptos_eyepacs_train": 0,
+   "components_2plus": 146,
+   "largest": 4
+  }
+ ],
+ "commit": "a472606b9747df2a05df6fdf7a1ff2a91da0deb7",
+ "image_tag": "retdx:225825b12515-57d5e6cc"
+}

@@ -1,0 +1,112 @@
+{
+ "analysis_status": "added after test opening; exploratory",
+ "commit": "6e2a1e56f42f9f075f6f9713a6c8a09016de199d",
+ "image_tag": "retdx:225825b12515-57d5e6cc",
+ "seed": 20261117,
+ "n_boot": 2000,
+ "reps": 500,
+ "seconds": {
+  "B1": 235.9,
+  "B5": 63.5,
+  "B6": 0.0,
+  "B7": 0.0,
+  "B8": 0.1,
+  "B2": 110.6,
+  "B3": 39.2,
+  "B4": 15.5
+ },
+ "B1": {
+  "rows": 1792,
+  "patient_rows": 112,
+  "lac_sets_checked": [
+   {
+    "dataset": "eyepacs_test",
+    "strategy": "marginal",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "eyepacs_test",
+    "strategy": "mondrian_eyeq",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "eyepacs_test",
+    "strategy": "eyeq_x_class",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "eyepacs_test",
+    "strategy": "mondrian_pred",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "eyepacs_test",
+    "strategy": "pred_x_class",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "messidor2",
+    "strategy": "marginal",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "messidor2",
+    "strategy": "mondrian_pred",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "messidor2",
+    "strategy": "pred_x_class",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "aptos2019",
+    "strategy": "mondrian_pred",
+    "sets_differing_from_saved": 0
+   },
+   {
+    "dataset": "aptos2019",
+    "strategy": "pred_x_class",
+    "sets_differing_from_saved": 0
+   }
+  ],
+  "messidor2_clusters": {
+   "n_images": 1744,
+   "n_patients": 874,
+   "n_duplicate_pairs_v3": 68,
+   "n_clusters": 835,
+   "n_clusters_joining_more_than_one_patient": 37,
+   "same_partition_as_saved_cluster_column": true
+  }
+ },
+ "B5": {
+  "b_rows": 27,
+  "c_rows": 9,
+  "d_checks": 20,
+  "d_check_max_abs_diff": 1.9693102054629819e-07,
+  "d_table2_reproduced_exactly": false,
+  "d_without_temperature_computed": false
+ },
+ "B6": {
+  "sets_differing_from_saved": {
+   "mondrian_pred": 0,
+   "pred_x_class": 0
+  }
+ },
+ "B7": {
+  "rows": 21
+ },
+ "B8": {
+  "fallback_total": 96
+ },
+ "B2": {
+  "rows": 960,
+  "infinite_cells_eyepacs": 0
+ },
+ "B3": {
+  "reps": 500
+ },
+ "B4": {
+  "reps": 500
+ }
+}

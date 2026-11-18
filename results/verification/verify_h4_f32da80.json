@@ -1,0 +1,1112 @@
+{
+ "meta": {
+  "script": "scripts/verify_h4.py",
+  "aptos": "<outputs>/eval_h4/aptos2019_453229f4/predictions/c__aptos2019.csv",
+  "calib_dir": "<outputs>/eval_phase4/test_7885d367/predictions",
+  "components": "<outputs>/audit/duplicates_aptos_v3/aptos_components.csv",
+  "alpha": 0.1,
+  "n_boot": 2000,
+  "bootstrap_seed": 777,
+  "split_seed": 20261112,
+  "min_cell": 9,
+  "numpy_version": "2.4.6",
+  "python_version": "3.11.9",
+  "created": "2026-11-17T10:43:58",
+  "runtime_seconds": 0.7,
+  "json_conventions": "NaN -> null; +inf -> \"inf\"",
+  "missed_definition": "referable image whose set is exactly {0}"
+ },
+ "input_checks": {
+  "aptos": {
+   "n_rows": 3662,
+   "n_used": 3662,
+   "n_excluded_unparsable_logits": 0,
+   "excluded_examples": [],
+   "n_members": 5,
+   "status_counts": {
+    "circle": 3561,
+    "fallback_bbox": 101
+   },
+   "status_counts_excluded": {}
+  },
+  "label_vs_diagnosis": {
+   "n_mismatch": 0,
+   "examples": [],
+   "n_diagnosis_missing": 0
+  },
+  "predicted_stratum_counts": {
+   "Usable": 1149,
+   "Good": 2297,
+   "Reject": 216
+  },
+  "label_counts": {
+   "0": 2175,
+   "1": 1487
+  },
+  "components": {
+   "covers_exactly": true,
+   "n_images_aptos": 3662,
+   "n_images_components_file": 3662,
+   "n_aptos_missing_from_components": 0,
+   "missing_examples": [],
+   "n_components_file_not_in_aptos": 0,
+   "extra_examples": [],
+   "n_components": 3501,
+   "max_component_size": 4,
+   "component_size_histogram": {
+    "1": 3348,
+    "2": 146,
+    "3": 6,
+    "4": 1
+   },
+   "missing_handling": "images missing from the components file are their own unit"
+  },
+  "calib": {
+   "calib_C_max_abs_diff_p_temperature": 9.4964391073038e-09,
+   "calib_C_n_predicted_stratum_empty": 0
+  }
+ },
+ "temperature": {
+  "T": 1.0973075048027852,
+  "log_T": 0.09285945632667447,
+  "nll": 0.19809469757830306,
+  "nll_at_T1": 0.1990765985854071,
+  "at_boundary": false,
+  "n": 2048
+ },
+ "calib_C_thresholds": {
+  "mondrian_pred": {
+   "variant": "mondrian_pred",
+   "thresholds": {
+    "Good": 0.2668686796835422,
+    "Reject": 0.5890430018552155,
+    "Usable": 0.33370716542409196
+   },
+   "n_calib": {
+    "Good": 3470,
+    "Reject": 1092,
+    "Usable": 1606
+   },
+   "min_n": 9,
+   "rank_rule": "k = ceil((n+1)(1-alpha)); k > n or n < min_n -> +inf"
+  },
+  "mondrian_pred_x_class": {
+   "variant": "mondrian_pred_x_class",
+   "thresholds": {
+    "Good|0": 0.13675421348460703,
+    "Good|1": 0.9198726124831611,
+    "Reject|0": 0.28949163922033627,
+    "Reject|1": 0.849033867806949,
+    "Usable|0": 0.1663810696781134,
+    "Usable|1": 0.8812285064025743
+   },
+   "n_calib": {
+    "Good|0": 2849,
+    "Good|1": 621,
+    "Reject|0": 781,
+    "Reject|1": 311,
+    "Usable|0": 1280,
+    "Usable|1": 326
+   },
+   "min_n": 9,
+   "rank_rule": "k = ceil((n+1)(1-alpha)); k > n or n < min_n -> +inf"
+  }
+ },
+ "side_by_side": {
+  "p_temperature_max_abs_diff": 1.0610896578056028e-08,
+  "sets_main_analysis": {
+   "mondrian_pred": {
+    "present": true,
+    "raw_value_counts": {
+     "1": 1814,
+     "0": 1786,
+     "": 58,
+     "01": 4
+    },
+    "n_distinct_raw_values": 4,
+    "parse_kinds": {
+     "ok": 3604,
+     "empty": 58
+    },
+    "n_differ_empty_as_empty_set": 0,
+    "n_differ_excluding_empty_cells": 0,
+    "examples": [],
+    "note": "empty cells are compared as the empty set and also counted separately"
+   },
+   "mondrian_pred_x_class": {
+    "present": true,
+    "raw_value_counts": {
+     "1": 1960,
+     "0": 1597,
+     "01": 105
+    },
+    "n_distinct_raw_values": 3,
+    "parse_kinds": {
+     "ok": 3662
+    },
+    "n_differ_empty_as_empty_set": 0,
+    "n_differ_excluding_empty_cells": 0,
+    "examples": [],
+    "note": "empty cells are compared as the empty set and also counted separately"
+   }
+  }
+ },
+ "h4_criterion": {
+  "stratum": "Reject (predicted)",
+  "n_referable": 131,
+  "confirmatory_eligible": true,
+  "min_referable_for_confirmatory": 30,
+  "estimate_diff_x_class_minus_stratum": -0.015267175572519083,
+  "ci95_lo": -0.03875968992248062,
+  "ci95_hi": 0.0,
+  "criterion": "upper limit < 0",
+  "criterion_met": false,
+  "unit": "duplicate component",
+  "bootstrap_seed": 777,
+  "note": "computed with this verifier's seed, not the preregistered 20261112"
+ },
+ "analyses": {
+  "component": {
+   "main_calib_C": {
+    "overall": {
+     "n": 3662,
+     "mondrian_pred": {
+      "coverage": 0.8902239213544512,
+      "coverage_by_class": {
+       "0": 0.8202298850574713,
+       "1": 0.9926025554808339
+      },
+      "mean_set_size": 0.9852539595849262,
+      "fraction_full_sets": 0.0010922992900054614,
+      "fraction_empty_sets": 0.015838339705079193
+     },
+     "mondrian_pred_x_class": {
+      "coverage": 0.8705625341343528,
+      "coverage_by_class": {
+       "0": 0.7820689655172414,
+       "1": 1.0
+      },
+      "mean_set_size": 1.0286728563626433,
+      "fraction_full_sets": 0.028672856362643363,
+      "fraction_empty_sets": 0.0
+     }
+    },
+    "strata": {
+     "Good": {
+      "n_images": 2297,
+      "n_referable": 824,
+      "n_non_referable": 1473,
+      "n_units": 2200,
+      "n_missed": {
+       "mondrian_pred": 0,
+       "mondrian_pred_x_class": 0
+      },
+      "n_missed_both": 0,
+      "n_missed_only_stratum": 0,
+      "n_missed_only_x_class": 0,
+      "n_missed_neither": 824,
+      "missed_rate": {
+       "mondrian_pred": 0.0,
+       "mondrian_pred_x_class": 0.0
+      },
+      "diff_x_class_minus_stratum": 0.0,
+      "coverage": {
+       "n": 2297,
+       "mondrian_pred": {
+        "coverage": 0.9103178058336961,
+        "coverage_by_class": {
+         "0": 0.8628649015614392,
+         "1": 0.9951456310679612
+        },
+        "mean_set_size": 0.9843273835437527,
+        "fraction_full_sets": 0.0,
+        "fraction_empty_sets": 0.01567261645624728
+       },
+       "mondrian_pred_x_class": {
+        "coverage": 0.892468437091859,
+        "coverage_by_class": {
+         "0": 0.8323150033944331,
+         "1": 1.0
+        },
+        "mean_set_size": 1.0309098824553766,
+        "fraction_full_sets": 0.03090988245537658,
+        "fraction_empty_sets": 0.0
+       }
+      }
+     },
+     "Usable": {
+      "n_images": 1149,
+      "n_referable": 532,
+      "n_non_referable": 617,
+      "n_units": 1091,
+      "n_missed": {
+       "mondrian_pred": 1,
+       "mondrian_pred_x_class": 0
+      },
+      "n_missed_both": 0,
+      "n_missed_only_stratum": 1,
+      "n_missed_only_x_class": 0,
+      "n_missed_neither": 531,
+      "missed_rate": {
+       "mondrian_pred": 0.0018796992481203006,
+       "mondrian_pred_x_class": 0.0
+      },
+      "diff_x_class_minus_stratum": -0.0018796992481203006,
+      "coverage": {
+       "n": 1149,
+       "mondrian_pred": {
+        "coverage": 0.8433420365535248,
+        "coverage_by_class": {
+         "0": 0.7163695299837926,
+         "1": 0.9906015037593985
+        },
+        "mean_set_size": 0.9808529155787642,
+        "fraction_full_sets": 0.0,
+        "fraction_empty_sets": 0.019147084421235857
+       },
+       "mondrian_pred_x_class": {
+        "coverage": 0.8189730200174065,
+        "coverage_by_class": {
+         "0": 0.6628849270664505,
+         "1": 1.0
+        },
+        "mean_set_size": 1.0243690165361183,
+        "fraction_full_sets": 0.024369016536118365,
+        "fraction_empty_sets": 0.0
+       }
+      },
+      "bootstrap": {
+       "rate_stratum": {
+        "lo": 0.0,
+        "hi": 0.00578062579507666,
+        "n_valid": 2000
+       },
+       "rate_x_class": {
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "diff_x_class_minus_stratum": {
+        "lo": -0.005780625795076662,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "n_units": 1091,
+       "n_boot": 2000,
+       "seed": 777
+      }
+     },
+     "Reject": {
+      "n_images": 216,
+      "n_referable": 131,
+      "n_non_referable": 85,
+      "n_units": 215,
+      "n_missed": {
+       "mondrian_pred": 2,
+       "mondrian_pred_x_class": 0
+      },
+      "n_missed_both": 0,
+      "n_missed_only_stratum": 2,
+      "n_missed_only_x_class": 0,
+      "n_missed_neither": 129,
+      "missed_rate": {
+       "mondrian_pred": 0.015267175572519083,
+       "mondrian_pred_x_class": 0.0
+      },
+      "diff_x_class_minus_stratum": -0.015267175572519083,
+      "coverage": {
+       "n": 216,
+       "mondrian_pred": {
+        "coverage": 0.9259259259259259,
+        "coverage_by_class": {
+         "0": 0.8352941176470589,
+         "1": 0.9847328244274809
+        },
+        "mean_set_size": 1.0185185185185186,
+        "fraction_full_sets": 0.018518518518518517,
+        "fraction_empty_sets": 0.0
+       },
+       "mondrian_pred_x_class": {
+        "coverage": 0.9120370370370371,
+        "coverage_by_class": {
+         "0": 0.7764705882352941,
+         "1": 1.0
+        },
+        "mean_set_size": 1.0277777777777777,
+        "fraction_full_sets": 0.027777777777777776,
+        "fraction_empty_sets": 0.0
+       }
+      },
+      "bootstrap": {
+       "rate_stratum": {
+        "lo": 0.0,
+        "hi": 0.03875968992248062,
+        "n_valid": 2000
+       },
+       "rate_x_class": {
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "diff_x_class_minus_stratum": {
+        "lo": -0.03875968992248062,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "n_units": 215,
+       "n_boot": 2000,
+       "seed": 777
+      }
+     }
+    }
+   },
+   "local_recalibration": {
+    "split": {
+     "n_images": 3662,
+     "floor_half": 1831,
+     "n_calib": 1831,
+     "n_eval": 1831,
+     "n_units_calib": 1751,
+     "n_units_eval": 1750,
+     "rule": "units sorted by name, default_rng(seed).permutation, walk; stop at first unit that would exceed floor(n/2)",
+     "seed": 20261112,
+     "n_units_shared_between_halves": 0,
+     "calib_half_strata_counts": {
+      "Good": {
+       "n": 1117,
+       "n_referable": 391
+      },
+      "Usable": {
+       "n": 595,
+       "n_referable": 283
+      },
+      "Reject": {
+       "n": 119,
+       "n_referable": 66
+      }
+     },
+     "side_by_side_half": {
+      "present": true,
+      "values": [
+       "calibration",
+       "evaluation"
+      ],
+      "crosstab_file_vs_mine": {
+       "calibration|calib": 1831,
+       "evaluation|eval": 1831
+      },
+      "mapping_used": {
+       "calibration": "calib",
+       "evaluation": "eval"
+      },
+      "n_differ": 0,
+      "note": "values containing 'cal' map to calib, 'eval'/'test' to eval; if any value is unmapped n_differ is null and only the cross-tab is reported"
+     }
+    },
+    "thresholds": {
+     "mondrian_pred": {
+      "variant": "mondrian_pred",
+      "thresholds": {
+       "Good": 0.189157911798987,
+       "Reject": 0.4506275124101691,
+       "Usable": 0.9300974030887937
+      },
+      "n_calib": {
+       "Good": 1117,
+       "Reject": 119,
+       "Usable": 595
+      },
+      "min_n": 9,
+      "rank_rule": "k = ceil((n+1)(1-alpha)); k > n or n < min_n -> +inf"
+     },
+     "mondrian_pred_x_class": {
+      "variant": "mondrian_pred_x_class",
+      "thresholds": {
+       "Good|0": 0.9266454506407664,
+       "Good|1": 0.022715872803426684,
+       "Reject|0": 0.9569014193249966,
+       "Reject|1": 0.1496642160983377,
+       "Usable|0": 0.9885852347963257,
+       "Usable|1": 0.028920463375271765
+      },
+      "n_calib": {
+       "Good|0": 726,
+       "Good|1": 391,
+       "Reject|0": 53,
+       "Reject|1": 66,
+       "Usable|0": 312,
+       "Usable|1": 283
+      },
+      "min_n": 9,
+      "rank_rule": "k = ceil((n+1)(1-alpha)); k > n or n < min_n -> +inf"
+     }
+    },
+    "evaluation": {
+     "overall": {
+      "n": 1831,
+      "mondrian_pred": {
+       "coverage": 0.900600764609503,
+       "coverage_by_class": {
+        "0": 0.8376383763837638,
+        "1": 0.9919678714859438
+       },
+       "mean_set_size": 1.0371381758601856,
+       "fraction_full_sets": 0.05953031130529765,
+       "fraction_empty_sets": 0.02239213544511196
+      },
+      "mondrian_pred_x_class": {
+       "coverage": 0.908793009284544,
+       "coverage_by_class": {
+        "0": 0.9040590405904059,
+        "1": 0.9156626506024096
+       },
+       "mean_set_size": 1.0021845985800109,
+       "fraction_full_sets": 0.026761332605133806,
+       "fraction_empty_sets": 0.024576734025122882
+      }
+     },
+     "strata": {
+      "Good": {
+       "n_images": 1180,
+       "n_referable": 433,
+       "n_non_referable": 747,
+       "n_units": 1132,
+       "n_missed": {
+        "mondrian_pred": 0,
+        "mondrian_pred_x_class": 10
+       },
+       "n_missed_both": 0,
+       "n_missed_only_stratum": 0,
+       "n_missed_only_x_class": 10,
+       "n_missed_neither": 423,
+       "missed_rate": {
+        "mondrian_pred": 0.0,
+        "mondrian_pred_x_class": 0.023094688221709007
+       },
+       "diff_x_class_minus_stratum": 0.023094688221709007,
+       "coverage": {
+        "n": 1180,
+        "mondrian_pred": {
+         "coverage": 0.8974576271186441,
+         "coverage_by_class": {
+          "0": 0.8447121820615796,
+          "1": 0.9884526558891455
+         },
+         "mean_set_size": 0.9652542372881356,
+         "fraction_full_sets": 0.0,
+         "fraction_empty_sets": 0.03474576271186441
+        },
+        "mondrian_pred_x_class": {
+         "coverage": 0.9135593220338983,
+         "coverage_by_class": {
+          "0": 0.9049531459170014,
+          "1": 0.9284064665127021
+         },
+         "mean_set_size": 0.961864406779661,
+         "fraction_full_sets": 0.0,
+         "fraction_empty_sets": 0.038135593220338986
+        }
+       }
+      },
+      "Usable": {
+       "n_images": 554,
+       "n_referable": 249,
+       "n_non_referable": 305,
+       "n_units": 523,
+       "n_missed": {
+        "mondrian_pred": 0,
+        "mondrian_pred_x_class": 26
+       },
+       "n_missed_both": 0,
+       "n_missed_only_stratum": 0,
+       "n_missed_only_x_class": 26,
+       "n_missed_neither": 223,
+       "missed_rate": {
+        "mondrian_pred": 0.0,
+        "mondrian_pred_x_class": 0.10441767068273092
+       },
+       "diff_x_class_minus_stratum": 0.10441767068273092,
+       "coverage": {
+        "n": 554,
+        "mondrian_pred": {
+         "coverage": 0.9007220216606499,
+         "coverage_by_class": {
+          "0": 0.819672131147541,
+          "1": 1.0
+         },
+         "mean_set_size": 1.1967509025270757,
+         "fraction_full_sets": 0.1967509025270758,
+         "fraction_empty_sets": 0.0
+        },
+        "mondrian_pred_x_class": {
+         "coverage": 0.9007220216606499,
+         "coverage_by_class": {
+          "0": 0.9049180327868852,
+          "1": 0.8955823293172691
+         },
+         "mean_set_size": 1.0812274368231047,
+         "fraction_full_sets": 0.0812274368231047,
+         "fraction_empty_sets": 0.0
+        }
+       },
+       "bootstrap": {
+        "rate_stratum": {
+         "lo": 0.0,
+         "hi": 0.0,
+         "n_valid": 2000
+        },
+        "rate_x_class": {
+         "lo": 0.06556707929073269,
+         "hi": 0.14845205269607836,
+         "n_valid": 2000
+        },
+        "diff_x_class_minus_stratum": {
+         "lo": 0.06556707929073269,
+         "hi": 0.14845205269607836,
+         "n_valid": 2000
+        },
+        "n_units": 523,
+        "n_boot": 2000,
+        "seed": 777
+       }
+      },
+      "Reject": {
+       "n_images": 97,
+       "n_referable": 65,
+       "n_non_referable": 32,
+       "n_units": 97,
+       "n_missed": {
+        "mondrian_pred": 1,
+        "mondrian_pred_x_class": 6
+       },
+       "n_missed_both": 1,
+       "n_missed_only_stratum": 0,
+       "n_missed_only_x_class": 5,
+       "n_missed_neither": 59,
+       "missed_rate": {
+        "mondrian_pred": 0.015384615384615385,
+        "mondrian_pred_x_class": 0.09230769230769231
+       },
+       "diff_x_class_minus_stratum": 0.07692307692307693,
+       "coverage": {
+        "n": 97,
+        "mondrian_pred": {
+         "coverage": 0.9381443298969072,
+         "coverage_by_class": {
+          "0": 0.84375,
+          "1": 0.9846153846153847
+         },
+         "mean_set_size": 1.0,
+         "fraction_full_sets": 0.0,
+         "fraction_empty_sets": 0.0
+        },
+        "mondrian_pred_x_class": {
+         "coverage": 0.8969072164948454,
+         "coverage_by_class": {
+          "0": 0.875,
+          "1": 0.9076923076923077
+         },
+         "mean_set_size": 1.041237113402062,
+         "fraction_full_sets": 0.041237113402061855,
+         "fraction_empty_sets": 0.0
+        }
+       },
+       "bootstrap": {
+        "rate_stratum": {
+         "lo": 0.0,
+         "hi": 0.05,
+         "n_valid": 2000
+        },
+        "rate_x_class": {
+         "lo": 0.03076923076923077,
+         "hi": 0.16666666666666666,
+         "n_valid": 2000
+        },
+        "diff_x_class_minus_stratum": {
+         "lo": 0.017234073641145528,
+         "hi": 0.14705882352941177,
+         "n_valid": 2000
+        },
+        "n_units": 97,
+        "n_boot": 2000,
+        "seed": 777
+       }
+      }
+     }
+    }
+   }
+  },
+  "image": {
+   "main_calib_C": {
+    "overall": {
+     "n": 3662,
+     "mondrian_pred": {
+      "coverage": 0.8902239213544512,
+      "coverage_by_class": {
+       "0": 0.8202298850574713,
+       "1": 0.9926025554808339
+      },
+      "mean_set_size": 0.9852539595849262,
+      "fraction_full_sets": 0.0010922992900054614,
+      "fraction_empty_sets": 0.015838339705079193
+     },
+     "mondrian_pred_x_class": {
+      "coverage": 0.8705625341343528,
+      "coverage_by_class": {
+       "0": 0.7820689655172414,
+       "1": 1.0
+      },
+      "mean_set_size": 1.0286728563626433,
+      "fraction_full_sets": 0.028672856362643363,
+      "fraction_empty_sets": 0.0
+     }
+    },
+    "strata": {
+     "Good": {
+      "n_images": 2297,
+      "n_referable": 824,
+      "n_non_referable": 1473,
+      "n_units": 2297,
+      "n_missed": {
+       "mondrian_pred": 0,
+       "mondrian_pred_x_class": 0
+      },
+      "n_missed_both": 0,
+      "n_missed_only_stratum": 0,
+      "n_missed_only_x_class": 0,
+      "n_missed_neither": 824,
+      "missed_rate": {
+       "mondrian_pred": 0.0,
+       "mondrian_pred_x_class": 0.0
+      },
+      "diff_x_class_minus_stratum": 0.0,
+      "coverage": {
+       "n": 2297,
+       "mondrian_pred": {
+        "coverage": 0.9103178058336961,
+        "coverage_by_class": {
+         "0": 0.8628649015614392,
+         "1": 0.9951456310679612
+        },
+        "mean_set_size": 0.9843273835437527,
+        "fraction_full_sets": 0.0,
+        "fraction_empty_sets": 0.01567261645624728
+       },
+       "mondrian_pred_x_class": {
+        "coverage": 0.892468437091859,
+        "coverage_by_class": {
+         "0": 0.8323150033944331,
+         "1": 1.0
+        },
+        "mean_set_size": 1.0309098824553766,
+        "fraction_full_sets": 0.03090988245537658,
+        "fraction_empty_sets": 0.0
+       }
+      }
+     },
+     "Usable": {
+      "n_images": 1149,
+      "n_referable": 532,
+      "n_non_referable": 617,
+      "n_units": 1149,
+      "n_missed": {
+       "mondrian_pred": 1,
+       "mondrian_pred_x_class": 0
+      },
+      "n_missed_both": 0,
+      "n_missed_only_stratum": 1,
+      "n_missed_only_x_class": 0,
+      "n_missed_neither": 531,
+      "missed_rate": {
+       "mondrian_pred": 0.0018796992481203006,
+       "mondrian_pred_x_class": 0.0
+      },
+      "diff_x_class_minus_stratum": -0.0018796992481203006,
+      "coverage": {
+       "n": 1149,
+       "mondrian_pred": {
+        "coverage": 0.8433420365535248,
+        "coverage_by_class": {
+         "0": 0.7163695299837926,
+         "1": 0.9906015037593985
+        },
+        "mean_set_size": 0.9808529155787642,
+        "fraction_full_sets": 0.0,
+        "fraction_empty_sets": 0.019147084421235857
+       },
+       "mondrian_pred_x_class": {
+        "coverage": 0.8189730200174065,
+        "coverage_by_class": {
+         "0": 0.6628849270664505,
+         "1": 1.0
+        },
+        "mean_set_size": 1.0243690165361183,
+        "fraction_full_sets": 0.024369016536118365,
+        "fraction_empty_sets": 0.0
+       }
+      },
+      "bootstrap": {
+       "rate_stratum": {
+        "lo": 0.0,
+        "hi": 0.005870841487279843,
+        "n_valid": 2000
+       },
+       "rate_x_class": {
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "diff_x_class_minus_stratum": {
+        "lo": -0.005870841487279843,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "n_units": 1149,
+       "n_boot": 2000,
+       "seed": 777
+      }
+     },
+     "Reject": {
+      "n_images": 216,
+      "n_referable": 131,
+      "n_non_referable": 85,
+      "n_units": 216,
+      "n_missed": {
+       "mondrian_pred": 2,
+       "mondrian_pred_x_class": 0
+      },
+      "n_missed_both": 0,
+      "n_missed_only_stratum": 2,
+      "n_missed_only_x_class": 0,
+      "n_missed_neither": 129,
+      "missed_rate": {
+       "mondrian_pred": 0.015267175572519083,
+       "mondrian_pred_x_class": 0.0
+      },
+      "diff_x_class_minus_stratum": -0.015267175572519083,
+      "coverage": {
+       "n": 216,
+       "mondrian_pred": {
+        "coverage": 0.9259259259259259,
+        "coverage_by_class": {
+         "0": 0.8352941176470589,
+         "1": 0.9847328244274809
+        },
+        "mean_set_size": 1.0185185185185186,
+        "fraction_full_sets": 0.018518518518518517,
+        "fraction_empty_sets": 0.0
+       },
+       "mondrian_pred_x_class": {
+        "coverage": 0.9120370370370371,
+        "coverage_by_class": {
+         "0": 0.7764705882352941,
+         "1": 1.0
+        },
+        "mean_set_size": 1.0277777777777777,
+        "fraction_full_sets": 0.027777777777777776,
+        "fraction_empty_sets": 0.0
+       }
+      },
+      "bootstrap": {
+       "rate_stratum": {
+        "lo": 0.0,
+        "hi": 0.03875968992248062,
+        "n_valid": 2000
+       },
+       "rate_x_class": {
+        "lo": 0.0,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "diff_x_class_minus_stratum": {
+        "lo": -0.03875968992248062,
+        "hi": 0.0,
+        "n_valid": 2000
+       },
+       "n_units": 216,
+       "n_boot": 2000,
+       "seed": 777
+      }
+     }
+    }
+   },
+   "local_recalibration": {
+    "split": {
+     "n_images": 3662,
+     "floor_half": 1831,
+     "n_calib": 1831,
+     "n_eval": 1831,
+     "n_units_calib": 1831,
+     "n_units_eval": 1831,
+     "rule": "units sorted by name, default_rng(seed).permutation, walk; stop at first unit that would exceed floor(n/2)",
+     "seed": 20261112,
+     "n_units_shared_between_halves": 0,
+     "calib_half_strata_counts": {
+      "Good": {
+       "n": 1176,
+       "n_referable": 396
+      },
+      "Usable": {
+       "n": 554,
+       "n_referable": 256
+      },
+      "Reject": {
+       "n": 101,
+       "n_referable": 55
+      }
+     },
+     "side_by_side_half": {
+      "present": true,
+      "values": [
+       "calibration",
+       "evaluation"
+      ],
+      "crosstab_file_vs_mine": {
+       "calibration|calib": 947,
+       "calibration|eval": 884,
+       "evaluation|calib": 884,
+       "evaluation|eval": 947
+      },
+      "mapping_used": {
+       "calibration": "calib",
+       "evaluation": "eval"
+      },
+      "n_differ": 1768,
+      "note": "values containing 'cal' map to calib, 'eval'/'test' to eval; if any value is unmapped n_differ is null and only the cross-tab is reported"
+     }
+    },
+    "thresholds": {
+     "mondrian_pred": {
+      "variant": "mondrian_pred",
+      "thresholds": {
+       "Good": 0.25495698710040093,
+       "Reject": 0.43587470684233043,
+       "Usable": 0.9132611656710219
+      },
+      "n_calib": {
+       "Good": 1176,
+       "Reject": 101,
+       "Usable": 554
+      },
+      "min_n": 9,
+      "rank_rule": "k = ceil((n+1)(1-alpha)); k > n or n < min_n -> +inf"
+     },
+     "mondrian_pred_x_class": {
+      "variant": "mondrian_pred_x_class",
+      "thresholds": {
+       "Good|0": 0.9261797562663873,
+       "Good|1": 0.016981187081644533,
+       "Reject|0": 0.9912817861284997,
+       "Reject|1": 0.16750837170456767,
+       "Usable|0": 0.9821642428160846,
+       "Usable|1": 0.024323277778263153
+      },
+      "n_calib": {
+       "Good|0": 780,
+       "Good|1": 396,
+       "Reject|0": 46,
+       "Reject|1": 55,
+       "Usable|0": 298,
+       "Usable|1": 256
+      },
+      "min_n": 9,
+      "rank_rule": "k = ceil((n+1)(1-alpha)); k > n or n < min_n -> +inf"
+     }
+    },
+    "evaluation": {
+     "overall": {
+      "n": 1831,
+      "mondrian_pred": {
+       "coverage": 0.906608410704533,
+       "coverage_by_class": {
+        "0": 0.8439581351094196,
+        "1": 0.9910256410256411
+       },
+       "mean_set_size": 1.040415073730202,
+       "fraction_full_sets": 0.05079191698525396,
+       "fraction_empty_sets": 0.010376843255051884
+      },
+      "mondrian_pred_x_class": {
+       "coverage": 0.892408519934462,
+       "coverage_by_class": {
+        "0": 0.8962892483349191,
+        "1": 0.8871794871794871
+       },
+       "mean_set_size": 0.9874385581649372,
+       "fraction_full_sets": 0.02184598580010923,
+       "fraction_empty_sets": 0.03440742763517204
+      }
+     },
+     "strata": {
+      "Good": {
+       "n_images": 1121,
+       "n_referable": 428,
+       "n_non_referable": 693,
+       "n_units": 1121,
+       "n_missed": {
+        "mondrian_pred": 0,
+        "mondrian_pred_x_class": 9
+       },
+       "n_missed_both": 0,
+       "n_missed_only_stratum": 0,
+       "n_missed_only_x_class": 9,
+       "n_missed_neither": 419,
+       "missed_rate": {
+        "mondrian_pred": 0.0,
+        "mondrian_pred_x_class": 0.02102803738317757
+       },
+       "diff_x_class_minus_stratum": 0.02102803738317757,
+       "coverage": {
+        "n": 1121,
+        "mondrian_pred": {
+         "coverage": 0.9170383586083853,
+         "coverage_by_class": {
+          "0": 0.8701298701298701,
+          "1": 0.9929906542056075
+         },
+         "mean_set_size": 0.9857270294380018,
+         "fraction_full_sets": 0.0,
+         "fraction_empty_sets": 0.014272970561998216
+        },
+        "mondrian_pred_x_class": {
+         "coverage": 0.8991971454058876,
+         "coverage_by_class": {
+          "0": 0.9047619047619048,
+          "1": 0.8901869158878505
+         },
+         "mean_set_size": 0.943800178412132,
+         "fraction_full_sets": 0.0,
+         "fraction_empty_sets": 0.056199821587867974
+        }
+       }
+      },
+      "Usable": {
+       "n_images": 595,
+       "n_referable": 276,
+       "n_non_referable": 319,
+       "n_units": 595,
+       "n_missed": {
+        "mondrian_pred": 0,
+        "mondrian_pred_x_class": 36
+       },
+       "n_missed_both": 0,
+       "n_missed_only_stratum": 0,
+       "n_missed_only_x_class": 36,
+       "n_missed_neither": 240,
+       "missed_rate": {
+        "mondrian_pred": 0.0,
+        "mondrian_pred_x_class": 0.13043478260869565
+       },
+       "diff_x_class_minus_stratum": 0.13043478260869565,
+       "coverage": {
+        "n": 595,
+        "mondrian_pred": {
+         "coverage": 0.8857142857142857,
+         "coverage_by_class": {
+          "0": 0.786833855799373,
+          "1": 1.0
+         },
+         "mean_set_size": 1.1563025210084035,
+         "fraction_full_sets": 0.15630252100840336,
+         "fraction_empty_sets": 0.0
+        },
+        "mondrian_pred_x_class": {
+         "coverage": 0.8689075630252101,
+         "coverage_by_class": {
+          "0": 0.8683385579937304,
+          "1": 0.8695652173913043
+         },
+         "mean_set_size": 1.026890756302521,
+         "fraction_full_sets": 0.02689075630252101,
+         "fraction_empty_sets": 0.0
+        }
+       },
+       "bootstrap": {
+        "rate_stratum": {
+         "lo": 0.0,
+         "hi": 0.0,
+         "n_valid": 2000
+        },
+        "rate_x_class": {
+         "lo": 0.09195296653144017,
+         "hi": 0.1705432838142646,
+         "n_valid": 2000
+        },
+        "diff_x_class_minus_stratum": {
+         "lo": 0.09195296653144017,
+         "hi": 0.1705432838142646,
+         "n_valid": 2000
+        },
+        "n_units": 595,
+        "n_boot": 2000,
+        "seed": 777
+       }
+      },
+      "Reject": {
+       "n_images": 115,
+       "n_referable": 76,
+       "n_non_referable": 39,
+       "n_units": 115,
+       "n_missed": {
+        "mondrian_pred": 2,
+        "mondrian_pred_x_class": 5
+       },
+       "n_missed_both": 2,
+       "n_missed_only_stratum": 0,
+       "n_missed_only_x_class": 3,
+       "n_missed_neither": 71,
+       "missed_rate": {
+        "mondrian_pred": 0.02631578947368421,
+        "mondrian_pred_x_class": 0.06578947368421052
+       },
+       "diff_x_class_minus_stratum": 0.039473684210526314,
+       "coverage": {
+        "n": 115,
+        "mondrian_pred": {
+         "coverage": 0.9130434782608695,
+         "coverage_by_class": {
+          "0": 0.8461538461538461,
+          "1": 0.9473684210526315
+         },
+         "mean_set_size": 0.9739130434782609,
+         "fraction_full_sets": 0.0,
+         "fraction_empty_sets": 0.02608695652173913
+        },
+        "mondrian_pred_x_class": {
+         "coverage": 0.9478260869565217,
+         "coverage_by_class": {
+          "0": 0.9743589743589743,
+          "1": 0.9342105263157895
+         },
+         "mean_set_size": 1.208695652173913,
+         "fraction_full_sets": 0.20869565217391303,
+         "fraction_empty_sets": 0.0
+        }
+       },
+       "bootstrap": {
+        "rate_stratum": {
+         "lo": 0.0,
+         "hi": 0.0658114035087718,
+         "n_valid": 2000
+        },
+        "rate_x_class": {
+         "lo": 0.0136986301369863,
+         "hi": 0.1267605633802817,
+         "n_valid": 2000
+        },
+        "diff_x_class_minus_stratum": {
+         "lo": 0.0,
+         "hi": 0.08860759493670886,
+         "n_valid": 2000
+        },
+        "n_units": 115,
+        "n_boot": 2000,
+        "seed": 777
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+# Near-duplicate audit before freezing the partitions (scripts/audit_duplicates.py).
+defaults:
+  - machine: example
+  - _self_
+
+debug: false
+seed: 20261107
+workers: 32
+eyepacs_records: ${machine.output_root}/preprocessed/eyepacs_512/records.csv
+messidor2_records: ${machine.output_root}/preprocessed/messidor2_512/records.csv
+output_dir: ${machine.output_root}/audit/duplicates
+# Candidate pairs: perceptual hashes at most this many bits apart (of 64).
+max_hamming: 12
+# Provisional: a pair is a duplicate when its thumbnails correlate at least this much.
+# Reviewed on the train-only grid before the partitions are frozen.
+min_correlation: 0.95
+# Pairs below this are only counted, not written: there are tens of millions of candidates.
+keep_correlation: 0.9
+grid_pairs_per_band: 10
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/audit_duplicates/${now:%Y%m%d_%H%M%S}

@@ -1,0 +1,3 @@
+analysis_status,dataset,predicted_stratum,n_referable,missed_both,missed_only_stratum,missed_only_x_class,missed_neither,mcnemar_exact_two_sided_p,note
+added after test opening; exploratory,aptos2019,Reject,131,0,2,0,129,0.5,"complement of the pre-registered bootstrap, which it does not replace"
+added after test opening; exploratory,aptos2019,Usable,532,0,1,0,531,1.0,"complement of the pre-registered bootstrap, which it does not replace"

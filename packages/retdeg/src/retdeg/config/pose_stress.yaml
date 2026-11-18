@@ -1,0 +1,95 @@
+# retdeg, configuration for EVALUATION ONLY (pose stress) and as a bridge to P2.
+#
+# Only pose (lateral offset, working distance, tilt) and pupil causes, with wide ranges that
+# go beyond what EyePACS contains. NOT calibrated against EyePACS and never used to train.
+# See docs/retdeg_configs.md.
+model:
+  # Tilt contributes to decentration: effective offset = delta + theta * theta_to_mm.
+  theta_to_mm: 0.12
+  decentration_tolerance_mm: 0.3
+
+  vignetting:
+    pupil_ref_mm: 4.5        # darkening starts below this pupil diameter
+    radius_frac: 0.75        # where the darkening ramp is centred
+    width_frac: 0.30
+    per_pupil_mm: 0.25       # strength per mm of pupil below pupil_ref_mm
+    per_distance_mm: 0.07    # strength per mm of working-distance error
+    per_decentration_mm: 0.28
+    max_strength: 0.95
+
+  pupil_crop:
+    start_mm: 3.5            # the useful field shrinks below this pupil diameter
+    radius_loss_per_mm: 0.32
+    min_radius_frac: 0.35
+    shift_per_mm: 0.10       # the crop follows the decentration
+    edge_frac: 0.06
+
+  crescent:
+    gain_per_mm: 0.22
+    max_gain: 0.50
+    shift_per_mm: 0.18       # how far the unaffected disc moves away from the crescent
+    edge_frac: 0.25
+    color: [1.0, 0.62, 0.28]
+
+  reflex:
+    gain_per_distance_mm: 0.025
+    gain_per_decentration_mm: 0.06
+    max_gain: 0.55
+    sigma_frac: 0.38
+    offset_per_mm: 0.18
+    color: [0.95, 0.95, 1.0]
+
+  defocus:
+    dead_zone_mm: 0.2
+    radius_per_mm: 0.012     # blur disc radius per mm of working-distance error
+
+  illumination:
+    gradient_per_mm: 0.22
+    gradient_per_distance_mm: 0.03
+    max_gradient: 0.75
+    field_per_mm: 0.10       # amplitude of the random low-frequency field
+    max_field: 0.40
+    field_cells: 4
+
+  blink:
+    edge_frac: 0.06
+    curvature: 0.30          # the lid margin is arched: it sits higher at the centre
+    color: [0.10, 0.045, 0.03]
+
+  motion:
+    length_per_mm: 0.10      # blur length per mm of relative motion during the exposure
+
+  # Media opacity (cataract-like veil). Added for the per-cause sampling; INITIAL
+  # ASSUMPTIONS, calibrated in calibrated.yaml.
+  opacity:
+    veil_max: 0.70           # share of the image replaced by scattered light at opacity 1
+    veil_cells: 8            # spatial scale of the scatter (cells per side)
+    glow_share: 0.35         # part of the scattered light that is a uniform glow
+    glow_color: [0.95, 0.92, 0.85]
+    desaturation_max: 0.60
+    absorption_max: 0.25
+
+
+nominal:
+  pupil_mm: 7.0
+  exposure_ms: 30.0
+
+severity:
+  mild:
+    n_causes: [0.6, 0.4]
+    jpeg_quality: [0, 0]
+    causes:
+      pose: {weight: 1.0, delta_mm: [0.0, 1.0], theta_deg: [0.0, 4.0], distance_mm: [0.0, 1.5]}
+      pupil: {weight: 1.0, pupil_mm: [4.0, 6.0]}
+  moderate:
+    n_causes: [0.5, 0.5]
+    jpeg_quality: [0, 0]
+    causes:
+      pose: {weight: 1.0, delta_mm: [1.0, 2.5], theta_deg: [4.0, 10.0], distance_mm: [1.5, 4.0]}
+      pupil: {weight: 1.0, pupil_mm: [3.0, 4.0]}
+  severe:
+    n_causes: [0.4, 0.6]
+    jpeg_quality: [0, 0]
+    causes:
+      pose: {weight: 1.0, delta_mm: [2.5, 4.0], theta_deg: [10.0, 16.0], distance_mm: [4.0, 7.0]}
+      pupil: {weight: 1.0, pupil_mm: [2.0, 3.0]}

@@ -1,0 +1,144 @@
+{
+ "eval": "test",
+ "phase4": true,
+ "n_boot": 2000,
+ "h3_delta": 0.03,
+ "h1_margin": 0.01,
+ "temperatures": {
+  "a": 0.9672632152716379,
+  "b": 1.0763336792197504,
+  "c": 1.1389478274737486
+ },
+ "external": "messidor2",
+ "runs": {
+  "a": [
+   "<outputs>/runs/p1_extA_s2/regime_a_member0_seed3154439933/20261112_160541_b2d6487f_regime_a_member0_seed3154439933",
+   "<outputs>/runs/p1_extA_s2/regime_a_member1_seed140741022/20261112_190609_b2d6487f_regime_a_member1_seed140741022",
+   "<outputs>/runs/p1_extA_s2/regime_a_member2_seed1536435490/20261112_205844_b2d6487f_regime_a_member2_seed1536435490",
+   "<outputs>/runs/p1_extA_s2/regime_a_member3_seed3373985094/20261112_225453_b2d6487f_regime_a_member3_seed3373985094",
+   "<outputs>/runs/p1_extA_s2/regime_a_member4_seed824385277/20261113_015320_b2d6487f_regime_a_member4_seed824385277"
+  ],
+  "b": [
+   "<outputs>/runs/p1_extA_s2/regime_b_member0_seed3154439933/20261112_165147_b2d6487f_regime_b_member0_seed3154439933",
+   "<outputs>/runs/p1_extA_s2/regime_b_member1_seed140741022/20261112_195216_b2d6487f_regime_b_member1_seed140741022",
+   "<outputs>/runs/p1_extA_s2/regime_b_member2_seed1536435490/20261112_214450_b2d6487f_regime_b_member2_seed1536435490",
+   "<outputs>/runs/p1_extA_s2/regime_b_member3_seed3373985094/20261112_234058_b2d6487f_regime_b_member3_seed3373985094",
+   "<outputs>/runs/p1_extA_s2/regime_b_member4_seed824385277/20261113_015719_b2d6487f_regime_b_member4_seed824385277"
+  ],
+  "c": [
+   "<outputs>/runs/p1_extA_s2/regime_c_member0_seed3154439933/20261112_175758_b2d6487f_regime_c_member0_seed3154439933",
+   "<outputs>/runs/p1_extA_s2/regime_c_member1_seed140741022/20261112_200019_b2d6487f_regime_c_member1_seed140741022",
+   "<outputs>/runs/p1_extA_s2/regime_c_member2_seed1536435490/20261112_214851_b2d6487f_regime_c_member2_seed1536435490",
+   "<outputs>/runs/p1_extA_s2/regime_c_member3_seed3373985094/20261113_004909_b2d6487f_regime_c_member3_seed3373985094",
+   "<outputs>/runs/p1_extA_s2/regime_c_member4_seed824385277/20261113_030524_b2d6487f_regime_c_member4_seed824385277"
+  ]
+ },
+ "mc_runs": {
+  "c": [
+   "<outputs>/runs/p1_extA_s2/regime_c_mc_member0_seed3171104576/20261113_041335_b2d6487f_regime_c_mc_member0_seed3171104576"
+  ]
+ },
+ "epochs": {
+  "a": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "b": [
+   2,
+   3,
+   5,
+   3,
+   4
+  ],
+  "c": [
+   6,
+   5,
+   3,
+   5,
+   4
+  ]
+ },
+ "degraded_set": {
+  "dir": "<outputs>/eval_extA/test_s2_7885d367/degraded_test_good_seed20261111",
+  "manifest_sha256": "894c78beec16d09c898f8c70e4bb1f3b34ca1f45003ca09abccd65981e83dff9",
+  "visible_fraction_mean": {
+   "mild": 0.9962,
+   "moderate": 0.9941,
+   "severe": 0.9596
+  },
+  "visible_fraction_below_half": {
+   "mild": 0.0,
+   "moderate": 0.0,
+   "severe": 0.0012
+  }
+ },
+ "pose_stress_set": {
+  "dir": "<outputs>/eval_extA/test_s2_7885d367/pose_stress_test_good_seed20261111",
+  "manifest_sha256": "36bb9aed46eac043f0778e4eb20cba0e8a1f6bec6045f78b1367149babf1fd0f",
+  "visible_fraction_mean": {
+   "mild": 1.0,
+   "moderate": 0.9363,
+   "severe": 0.5767
+  }
+ },
+ "h1_power_inputs": {
+  "auc_good": {
+   "a": 0.9520416353887948,
+   "b": 0.9557081957910528
+  },
+  "within_class_corr": 0.9531513569667072,
+  "corr_by_class": [
+   0.9470353537721755,
+   0.9828857753582387
+  ],
+  "n_good": 4918
+ },
+ "predicted_stratum_counts": {
+  "calib_C": {
+   "Good": 3250,
+   "Usable": 1807,
+   "Reject": 1111
+  },
+  "test": {
+   "Good": 6344,
+   "Usable": 3580,
+   "Reject": 2218
+  },
+  "messidor2": {
+   "Good": 1498,
+   "Usable": 233,
+   "Reject": 13
+  }
+ },
+ "n": {
+  "calib_T": 2048,
+  "calib_C": 6168,
+  "test": 12142,
+  "test_good@none": 4918,
+  "test_good@mild": 4918,
+  "test_good@moderate": 4918,
+  "test_good@severe": 4918,
+  "test_good@pose_mild": 4918,
+  "test_good@pose_moderate": 4918,
+  "test_good@pose_severe": 4918,
+  "messidor2": 1744
+ },
+ "timings_seconds": {
+  "degraded_sets": 2233.1,
+  "inference": 1753.9,
+  "probabilities": 10.1,
+  "auc_bootstrap": 269.4,
+  "conformal": 2.1,
+  "h3_bootstrap": 36.2,
+  "h2": 83.9,
+  "pose_stress": 169.4,
+  "sensitivity": 302.5,
+  "external": 33.5,
+  "tables": 2.9
+ },
+ "seconds": 4900.7,
+ "commit": "7885d367651a15be4f62691baafc96262c7a7386"
+}

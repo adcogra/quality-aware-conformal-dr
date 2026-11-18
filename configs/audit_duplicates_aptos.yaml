@@ -1,0 +1,30 @@
+# Duplicate audit of APTOS 2019 (scripts/audit_duplicates_aptos.py): the version 3 method and thresholds.
+# Run after the internal test set was opened, before APTOS was opened for H4.
+defaults:
+  - machine: example
+  - data: eyepacs
+  - _self_
+
+debug: false
+workers: 32
+device: cpu
+cnn_backbone: convnext_tiny.fb_in22k_ft_in1k
+neighbours: 20
+eyepacs_records: ${machine.output_root}/preprocessed/eyepacs_512/records.csv
+messidor2_records: ${machine.output_root}/preprocessed/messidor2_512/records.csv
+v3_dir: ${machine.output_root}/audit/duplicates_v3
+aptos_images_dir: ${machine.aptos2019_root}/train_images
+aptos_labels: ${machine.aptos2019_root}/train.csv
+aptos_records: ${machine.output_root}/preprocessed_ext/aptos2019_512/records.csv
+output_dir: ${machine.output_root}/audit/duplicates_aptos_v3
+# Version 3 thresholds and rule against chains (configs/link_components.yaml); APTOS has no
+# patient ids, so the limit is on images (12, the image limit of the rule).
+min_cells: 14
+min_inliers: 20
+strict_cells: 16
+max_images: 12
+sensitivity_cells: [12, 14, 16]
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/audit_duplicates_aptos/${now:%Y%m%d_%H%M%S}

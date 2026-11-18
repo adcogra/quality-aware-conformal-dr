@@ -1,0 +1,14 @@
+| regime | set | variant | quantity | value | low | high | n | positives |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| a | messidor2 | all | auc | 0.9776 | 0.9693 | 0.9843 | 1744 | 457 |
+| a | messidor2 | one_image_per_duplicate | auc | 0.9775 | 0.9690 | 0.9843 | 1677 | 436 |
+| a | messidor2 | all | lac_coverage_marginal | 0.8635 | 0.8458 | 0.8820 | 1744 | 457 |
+| a | messidor2 | all | lac_coverage_mondrian_pred | 0.8372 | 0.8180 | 0.8567 | 1744 | 457 |
+| b | messidor2 | all | auc | 0.9816 | 0.9745 | 0.9873 | 1744 | 457 |
+| b | messidor2 | one_image_per_duplicate | auc | 0.9815 | 0.9744 | 0.9872 | 1677 | 436 |
+| b | messidor2 | all | lac_coverage_marginal | 0.8704 | 0.8526 | 0.8878 | 1744 | 457 |
+| b | messidor2 | all | lac_coverage_mondrian_pred | 0.8423 | 0.8227 | 0.8621 | 1744 | 457 |
+| c | messidor2 | all | auc | 0.9761 | 0.9673 | 0.9832 | 1744 | 457 |
+| c | messidor2 | one_image_per_duplicate | auc | 0.9758 | 0.9669 | 0.9831 | 1677 | 436 |
+| c | messidor2 | all | lac_coverage_marginal | 0.8761 | 0.8587 | 0.8938 | 1744 | 457 |
+| c | messidor2 | all | lac_coverage_mondrian_pred | 0.8337 | 0.8137 | 0.8541 | 1744 | 457 |

@@ -1,0 +1,11 @@
+analysis_status,dataset,strategy,sets_differing_from_saved
+added after test opening; exploratory,eyepacs_test,marginal,0
+added after test opening; exploratory,eyepacs_test,mondrian_eyeq,0
+added after test opening; exploratory,eyepacs_test,eyeq_x_class,0
+added after test opening; exploratory,eyepacs_test,mondrian_pred,0
+added after test opening; exploratory,eyepacs_test,pred_x_class,0
+added after test opening; exploratory,messidor2,marginal,0
+added after test opening; exploratory,messidor2,mondrian_pred,0
+added after test opening; exploratory,messidor2,pred_x_class,0
+added after test opening; exploratory,aptos2019,mondrian_pred,0
+added after test opening; exploratory,aptos2019,pred_x_class,0

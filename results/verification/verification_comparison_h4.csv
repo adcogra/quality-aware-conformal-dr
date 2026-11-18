@@ -1,0 +1,139 @@
+quantity,pipeline,verifier,abs_diff,tolerance,match
+component main Reject n_images,216,216,0.0,0,True
+component main Reject n_referable,131,131,0.0,0,True
+component main Reject n_units,215,215,0.0,0,True
+component main Reject missed stratum,0.015267175572519083,0.015267175572519083,0.0,0.0005,True
+component main Reject missed x_class,0.0,0.0,0.0,0.0005,True
+component main Reject both miss,0,0,0.0,0,True
+component main Reject only stratum,2,2,0.0,0,True
+component main Reject only x_class,0,0,0.0,0,True
+component main Reject difference,-0.015267175572519083,-0.015267175572519083,0.0,0.0005,True
+component main Reject CI low,-0.03875968992248062,-0.03875968992248062,0.0,0.003,True
+component main Reject CI high,0.0,0.0,0.0,0.003,True
+component main Usable n_images,1149,1149,0.0,0,True
+component main Usable n_referable,532,532,0.0,0,True
+component main Usable n_units,1091,1091,0.0,0,True
+component main Usable missed stratum,0.0018796992481203006,0.0018796992481203006,0.0,0.0005,True
+component main Usable missed x_class,0.0,0.0,0.0,0.0005,True
+component main Usable both miss,0,0,0.0,0,True
+component main Usable only stratum,1,1,0.0,0,True
+component main Usable only x_class,0,0,0.0,0,True
+component main Usable difference,-0.0018796992481203006,-0.0018796992481203006,0.0,0.0005,True
+component main Usable CI low,-0.005791785844977334,-0.005780625795076662,1.1160049900671778e-05,0.003,True
+component main Usable CI high,0.0,0.0,0.0,0.003,True
+component local Reject n_images,97,97,0.0,0,True
+component local Reject n_referable,65,65,0.0,0,True
+component local Reject n_units,97,97,0.0,0,True
+component local Reject missed stratum,0.015384615384615385,0.015384615384615385,0.0,0.0005,True
+component local Reject missed x_class,0.09230769230769231,0.09230769230769231,0.0,0.0005,True
+component local Reject both miss,1,1,0.0,0,True
+component local Reject only stratum,0,0,0.0,0,True
+component local Reject only x_class,5,5,0.0,0,True
+component local Reject difference,0.07692307692307693,0.07692307692307693,0.0,0.0005,True
+component local Reject CI low,0.016129032258064516,0.017234073641145528,0.0011050413830810124,0.003,True
+component local Reject CI high,0.1492537313432836,0.14705882352941177,0.002194907813871827,0.003,True
+component local Usable n_images,554,554,0.0,0,True
+component local Usable n_referable,249,249,0.0,0,True
+component local Usable n_units,523,523,0.0,0,True
+component local Usable missed stratum,0.0,0.0,0.0,0.0005,True
+component local Usable missed x_class,0.10441767068273092,0.10441767068273092,0.0,0.0005,True
+component local Usable both miss,0,0,0.0,0,True
+component local Usable only stratum,0,0,0.0,0,True
+component local Usable only x_class,26,26,0.0,0,True
+component local Usable difference,0.10441767068273092,0.10441767068273092,0.0,0.0005,True
+component local Usable CI low,0.06666015625,0.06556707929073269,0.0010930769592673167,0.003,True
+component local Usable CI high,0.1447458720330237,0.14845205269607836,0.00370618066305467,0.003,False
+component local n_calibration,1831,1831,0.0,0,True
+component local halves differing (file vs verifier),0,0,0.0,0,True
+component local threshold x_class Good|0,0.9266454479016855,0.9266454506407664,2.739080962044227e-09,0.0005,True
+component local n cell Good|0,726,726,0.0,0,True
+component local threshold x_class Good|1,0.02271587436978384,0.022715872803426684,1.56635715509168e-09,0.0005,True
+component local n cell Good|1,391,391,0.0,0,True
+component local threshold x_class Usable|0,0.9885852339563275,0.9885852347963257,8.399981821227698e-10,0.0005,True
+component local n cell Usable|0,312,312,0.0,0,True
+component local threshold x_class Usable|1,0.02892046566691653,0.028920463375271765,2.291644762841827e-09,0.0005,True
+component local n cell Usable|1,283,283,0.0,0,True
+component local threshold x_class Reject|0,0.9569014174895484,0.9569014193249966,1.8354482378413195e-09,0.0005,True
+component local n cell Reject|0,53,53,0.0,0,True
+component local threshold x_class Reject|1,0.1496642187479944,0.1496642160983377,2.649656716258164e-09,0.0005,True
+component local n cell Reject|1,66,66,0.0,0,True
+component local threshold stratum Good,0.1891579158381369,0.189157911798987,4.039149903434236e-09,0.0005,True
+component local n stratum Good,1117,1117,0.0,0,True
+component local threshold stratum Usable,0.9300973987283545,0.9300974030887937,4.360439231909652e-09,0.0005,True
+component local n stratum Usable,595,595,0.0,0,True
+component local threshold stratum Reject,0.45062751368608733,0.4506275124101691,1.275918259935338e-09,0.0005,True
+component local n stratum Reject,119,119,0.0,0,True
+image main Reject n_images,216,216,0.0,0,True
+image main Reject n_referable,131,131,0.0,0,True
+image main Reject n_units,216,216,0.0,0,True
+image main Reject missed stratum,0.015267175572519083,0.015267175572519083,0.0,0.0005,True
+image main Reject missed x_class,0.0,0.0,0.0,0.0005,True
+image main Reject both miss,0,0,0.0,0,True
+image main Reject only stratum,2,2,0.0,0,True
+image main Reject only x_class,0,0,0.0,0,True
+image main Reject difference,-0.015267175572519083,-0.015267175572519083,0.0,0.0005,True
+image main Reject CI low,-0.03876726017441859,-0.03875968992248062,7.570251937968897e-06,0.003,True
+image main Reject CI high,0.0,0.0,0.0,0.003,True
+image main Usable n_images,1149,1149,0.0,0,True
+image main Usable n_referable,532,532,0.0,0,True
+image main Usable n_units,1149,1149,0.0,0,True
+image main Usable missed stratum,0.0018796992481203006,0.0018796992481203006,0.0,0.0005,True
+image main Usable missed x_class,0.0,0.0,0.0,0.0005,True
+image main Usable both miss,0,0,0.0,0,True
+image main Usable only stratum,1,1,0.0,0,True
+image main Usable only x_class,0,0,0.0,0,True
+image main Usable difference,-0.0018796992481203006,-0.0018796992481203006,0.0,0.0005,True
+image main Usable CI low,-0.005940594059405941,-0.005870841487279843,6.975257212609755e-05,0.003,True
+image main Usable CI high,0.0,0.0,0.0,0.003,True
+image local Reject n_images,115,115,0.0,0,True
+image local Reject n_referable,76,76,0.0,0,True
+image local Reject n_units,115,115,0.0,0,True
+image local Reject missed stratum,0.02631578947368421,0.02631578947368421,0.0,0.0005,True
+image local Reject missed x_class,0.06578947368421052,0.06578947368421052,0.0,0.0005,True
+image local Reject both miss,2,2,0.0,0,True
+image local Reject only stratum,0,0,0.0,0,True
+image local Reject only x_class,3,3,0.0,0,True
+image local Reject difference,0.039473684210526314,0.039473684210526314,0.0,0.0005,True
+image local Reject CI low,0.0,0.0,0.0,0.003,True
+image local Reject CI high,0.08571428571428572,0.08860759493670886,0.002893309222423146,0.003,True
+image local Usable n_images,595,595,0.0,0,True
+image local Usable n_referable,276,276,0.0,0,True
+image local Usable n_units,595,595,0.0,0,True
+image local Usable missed stratum,0.0,0.0,0.0,0.0005,True
+image local Usable missed x_class,0.13043478260869565,0.13043478260869565,0.0,0.0005,True
+image local Usable both miss,0,0,0.0,0,True
+image local Usable only stratum,0,0,0.0,0,True
+image local Usable only x_class,36,36,0.0,0,True
+image local Usable difference,0.13043478260869565,0.13043478260869565,0.0,0.0005,True
+image local Usable CI low,0.09440052700922266,0.09195296653144017,0.0024475604777824955,0.003,True
+image local Usable CI high,0.17182264819587628,0.1705432838142646,0.0012793643816116917,0.003,True
+image local n_calibration,1831,1831,0.0,0,True
+image local threshold x_class Good|0,0.9261797521879742,0.9261797562663873,4.078413051722407e-09,0.0005,True
+image local n cell Good|0,780,780,0.0,0,True
+image local threshold x_class Good|1,0.016981188819006787,0.016981187081644533,1.7373622540617362e-09,0.0005,True
+image local n cell Good|1,396,396,0.0,0,True
+image local threshold x_class Usable|0,0.9821642412255986,0.9821642428160846,1.5904859651527659e-09,0.0005,True
+image local n cell Usable|0,298,298,0.0,0,True
+image local threshold x_class Usable|1,0.024323280009145187,0.024323277778263153,2.230882034659487e-09,0.0005,True
+image local n cell Usable|1,256,256,0.0,0,True
+image local threshold x_class Reject|0,0.9912817848212028,0.9912817861284997,1.3072969373695287e-09,0.0005,True
+image local n cell Reject|0,46,46,0.0,0,True
+image local threshold x_class Reject|1,0.16750837683085673,0.16750837170456767,5.126289059909084e-09,0.0005,True
+image local n cell Reject|1,55,55,0.0,0,True
+image local threshold stratum Good,0.25495699021571616,0.25495698710040093,3.115315228008342e-09,0.0005,True
+image local n stratum Good,1176,1176,0.0,0,True
+image local threshold stratum Usable,0.913261162219591,0.9132611656710219,3.451430918843812e-09,0.0005,True
+image local n stratum Usable,554,554,0.0,0,True
+image local threshold stratum Reject,0.4358747042743175,0.43587470684233043,2.5680129134286744e-09,0.0005,True
+image local n stratum Reject,101,101,0.0,0,True
+calib_C threshold stratum Good,0.26686868326253654,0.2668686796835422,3.5789943231279153e-09,0.0005,True
+calib_C threshold stratum Reject,0.5890430007902903,0.5890430018552155,1.0649252590866354e-09,0.0005,True
+calib_C threshold stratum Usable,0.33370716689656765,0.33370716542409196,1.4724756969286545e-09,0.0005,True
+calib_C threshold x_class Good|0,0.13675421908292962,0.13675421348460703,5.598322583288962e-09,0.0005,True
+calib_C threshold x_class Good|1,0.9198726089726545,0.9198726124831611,3.5105065521179313e-09,0.0005,True
+calib_C threshold x_class Reject|0,0.2894916436027202,0.28949163922033627,4.382383900214393e-09,0.0005,True
+calib_C threshold x_class Reject|1,0.8490338644730007,0.849033867806949,3.333948339623305e-09,0.0005,True
+calib_C threshold x_class Usable|0,0.166381075606435,0.1663810696781134,5.928321611392562e-09,0.0005,True
+calib_C threshold x_class Usable|1,0.8812285019261337,0.8812285064025743,4.4764406625930064e-09,0.0005,True
+temperature c,1.0973075307141023,1.0973075048027852,2.591131709195338e-08,0.0005,True
+H4 met (1/0),0,0,0.0,0,True

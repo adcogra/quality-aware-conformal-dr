@@ -1,0 +1,6 @@
+from,calib_C,calib_T,reserved_p4,train,val
+calib_C,0,0,0,38,0
+calib_T,0,0,0,14,1
+reserved_p4,8,4,0,80,3
+test,12,2,18,83,10
+val,2,0,0,28,0

@@ -1,0 +1,13 @@
+analysis_status,eyeq,predicted,n,referable,coverage_mondrian_pred
+added after test opening; exploratory,Good,Good,4847,823,0.9011759851454508
+added after test opening; exploratory,Good,Usable,70,15,0.9571428571428572
+added after test opening; exploratory,Good,Reject,1,1,1.0
+added after test opening; exploratory,Usable,Good,346,62,0.9277456647398844
+added after test opening; exploratory,Usable,Usable,1445,311,0.9024221453287197
+added after test opening; exploratory,Usable,Reject,102,27,0.9313725490196079
+added after test opening; exploratory,Reject,Good,18,2,0.9444444444444444
+added after test opening; exploratory,Reject,Usable,204,33,0.9215686274509803
+added after test opening; exploratory,Reject,Reject,1423,420,0.8981026001405481
+added after test opening; exploratory,no EyeQ,Good,1541,262,0.9136924075275795
+added after test opening; exploratory,no EyeQ,Usable,1492,309,0.9182305630026809
+added after test opening; exploratory,no EyeQ,Reject,653,178,0.9249617151607963

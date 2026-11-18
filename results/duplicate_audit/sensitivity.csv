@@ -1,0 +1,4 @@
+min_cells,min_inliers,pairs_cross_partition,pairs_eyepacs_messidor2,pairs_messidor2_messidor2,pairs_same_partition,pairs_same_patient,components,linked_patients,largest_patients,largest_images
+12,20,626,0,70,469,37,561,1173,37,74
+14,20,514,0,68,377,31,526,1077,18,36
+16,20,436,0,62,309,22,475,958,4,8

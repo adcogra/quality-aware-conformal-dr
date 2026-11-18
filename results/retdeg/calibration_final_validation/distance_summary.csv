@@ -1,0 +1,4 @@
+level,target,mean_normalised_wasserstein
+mild,Good,0.08248817057768985
+moderate,Usable,0.27784192963891335
+severe,Reject,0.3822308393667851

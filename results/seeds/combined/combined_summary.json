@@ -1,0 +1,12 @@
+{
+ "runs": {
+  "core": "<outputs>/eval_phase4/test_7885d367",
+  "s2": "<outputs>/eval_extA/test_s2_7885d367",
+  "s3": "<outputs>/eval_extA/test_s3_7885d367"
+ },
+ "n_boot": 2000,
+ "seed": 20261111,
+ "n_checks": 130,
+ "n_checks_failed": 0,
+ "max_abs_diff": 0.0
+}

@@ -1,0 +1,7 @@
+# Keep LF line endings everywhere.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+# The pre-registered plan files are kept byte for byte: no line-ending conversion.
+preregistration/analysis_plan_P1.md -text
+preregistration/analysis_plan_P1_frozen.md -text

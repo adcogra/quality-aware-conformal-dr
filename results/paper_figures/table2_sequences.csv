@@ -1,0 +1,11 @@
+family,contrast,criterion,low_95,high_95,adjusted_level,low_adjusted,high_adjusted,met,confirmatory,accepted
+H1 (fixed sequence),b-a Usable+Reject (gain),lower_gt 0.0,0.002307712675244406,0.010107145902107218,,,,True,True,True
+H1 (fixed sequence),b-a Good (non-inferiority),lower_gt -0.01,-0.0032513485863705253,0.0032625118110504187,,,,True,True,True
+H1 (fixed sequence),c-a Usable+Reject (gain),lower_gt 0.0,-0.004374202437169427,0.00417144170106789,,,,False,True,False
+H1 (fixed sequence),c-a Good (non-inferiority),lower_gt -0.01,-0.0033071826045863355,0.0038030558814360744,,,,True,False,False
+"H3 LAC, primary (conditional on calib_C; regime c, primary regime)",H3a marginal,upper_lt 0.9,0.8118927579721809,0.8496901605105847,,,,True,True,True
+"H3 LAC, primary (conditional on calib_C; regime c, primary regime)",H3b mondrian_eyeq,lower_ge 0.87,0.8904237907852733,0.9211356220479074,,,,True,True,True
+"H3 LAC, primary (conditional on calib_C; regime c, primary regime)",H3c mondrian_pred,lower_ge 0.87,0.8848787725073428,0.9163789649783178,,,,True,True,True
+"H2 (regime c, primary)",real (EyeQ),lower_gt 0.0,0.2146169021643987,0.2566810139316852,0.9833333333333333,0.20986820687941432,0.26231182480542636,True,,True
+"H2 (regime c, primary)",synthetic (level),lower_gt 0.0,0.10676202221945721,0.1352171096422083,0.975,0.10422050535119838,0.1378177540285075,True,,True
+"H2 (regime c, primary)",epistemic minus aleatoric (EyeQ),lower_gt 0.0,-0.11883881270041596,-0.09087666787536337,0.95,-0.11883881270041596,-0.09087666787536337,False,,False

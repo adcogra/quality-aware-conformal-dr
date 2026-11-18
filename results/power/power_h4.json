@@ -1,0 +1,105 @@
+{
+ "hypothesis": "H4: upper 95% limit of (missed rate stratum x class - missed rate stratum) < 0, predicted Reject, APTOS",
+ "observed_eyepacs_test": {
+  "referable": 626,
+  "both": 55,
+  "only_stratum": 96,
+  "only_x_class": 0,
+  "neither": 475
+ },
+ "n_sim": 2000,
+ "n_boot": 2000,
+ "seed": 20261112,
+ "results": {
+  "observed_eyepacs prevalence=0.29 n_reject_pred=200": {
+   "power": 0.9765,
+   "mean_upper_95": -0.06646905106839827,
+   "mean_referable": 57.9695
+  },
+  "observed_eyepacs prevalence=0.29 n_reject_pred=400": {
+   "power": 1.0,
+   "mean_upper_95": -0.09141997168363752,
+   "mean_referable": 115.908
+  },
+  "observed_eyepacs prevalence=0.29 n_reject_pred=800": {
+   "power": 1.0,
+   "mean_upper_95": -0.10870451941290779,
+   "mean_referable": 232.42
+  },
+  "observed_eyepacs prevalence=0.5 n_reject_pred=200": {
+   "power": 1.0,
+   "mean_upper_95": -0.08541433769095,
+   "mean_referable": 100.076
+  },
+  "observed_eyepacs prevalence=0.5 n_reject_pred=400": {
+   "power": 1.0,
+   "mean_upper_95": -0.10520826249009278,
+   "mean_referable": 200.04
+  },
+  "observed_eyepacs prevalence=0.5 n_reject_pred=800": {
+   "power": 1.0,
+   "mean_upper_95": -0.11871702100555517,
+   "mean_referable": 399.5765
+  },
+  "half_effect prevalence=0.29 n_reject_pred=200": {
+   "power": 0.647,
+   "mean_upper_95": -0.01872566276827588,
+   "mean_referable": 58.095
+  },
+  "half_effect prevalence=0.29 n_reject_pred=400": {
+   "power": 0.9765,
+   "mean_upper_95": -0.03212096790145783,
+   "mean_referable": 115.9275
+  },
+  "half_effect prevalence=0.29 n_reject_pred=800": {
+   "power": 1.0,
+   "mean_upper_95": -0.04432816163432595,
+   "mean_referable": 231.6255
+  },
+  "half_effect prevalence=0.5 n_reject_pred=200": {
+   "power": 0.9535,
+   "mean_upper_95": -0.030125663465811713,
+   "mean_referable": 99.992
+  },
+  "half_effect prevalence=0.5 n_reject_pred=400": {
+   "power": 1.0,
+   "mean_upper_95": -0.041548191743076564,
+   "mean_referable": 200.14
+  },
+  "half_effect prevalence=0.5 n_reject_pred=800": {
+   "power": 1.0,
+   "mean_upper_95": -0.052012990555820565,
+   "mean_referable": 399.6635
+  },
+  "half_effect_with_discordance prevalence=0.29 n_reject_pred=200": {
+   "power": 0.2595,
+   "mean_upper_95": 0.016965484980027697,
+   "mean_referable": 58.326
+  },
+  "half_effect_with_discordance prevalence=0.29 n_reject_pred=400": {
+   "power": 0.504,
+   "mean_upper_95": -0.0034090278194220335,
+   "mean_referable": 115.63
+  },
+  "half_effect_with_discordance prevalence=0.29 n_reject_pred=800": {
+   "power": 0.81,
+   "mean_upper_95": -0.01884780339407819,
+   "mean_referable": 232.264
+  },
+  "half_effect_with_discordance prevalence=0.5 n_reject_pred=200": {
+   "power": 0.444,
+   "mean_upper_95": 2.6675582730246118e-05,
+   "mean_referable": 99.836
+  },
+  "half_effect_with_discordance prevalence=0.5 n_reject_pred=400": {
+   "power": 0.7425,
+   "mean_upper_95": -0.015427622526667616,
+   "mean_referable": 199.721
+  },
+  "half_effect_with_discordance prevalence=0.5 n_reject_pred=800": {
+   "power": 0.964,
+   "mean_upper_95": -0.027344633203115674,
+   "mean_referable": 400.1255
+  }
+ }
+}

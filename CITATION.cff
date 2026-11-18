@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, retdeg or the results, please cite the paper and this repository."
+title: "Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening (code)"
+version: 1.0.0
+# date-released: set on the day of the release
+license: MIT
+repository-code: "https://github.com/adcogra/quality-aware-conformal-dr"
+keywords:
+  - diabetic retinopathy
+  - conformal prediction
+  - image quality
+  - uncertainty quantification
+  - data augmentation
+  - fundus photography
+  - pre-registration
+authors:
+  - family-names: Colomer
+    given-names: Adrián
+    orcid: "https://orcid.org/0000-0002-7616-6029"
+    affiliation: "HUMAN-tech, Universitat Politècnica de València"
+  - family-names: Antón
+    given-names: Alfonso
+    orcid: "https://orcid.org/0000-0001-8849-4129"
+    affiliation: "Institut Català de la Retina, Barcelona; Department of Ophthalmology, Universitat Internacional de Catalunya, Barcelona"

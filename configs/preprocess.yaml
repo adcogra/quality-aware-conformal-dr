@@ -1,0 +1,33 @@
+# Field-of-view crop and resize. `validation=true` runs the ~200-image check first;
+# the full run needs validation=false and an approved validation report.
+defaults:
+  - machine: example
+  - _self_
+
+debug: false
+# eyepacs, messidor2 or aptos2019 (external test sets: full run only, same code and size).
+dataset: eyepacs
+seed: 20261107
+labels_dir: ${machine.data_root}/labels
+images_dir: ${machine.eyepacs_root}/images
+output_dir: ${machine.output_root}/preprocessed/eyepacs_${size}
+size: 512
+messidor2_images_dir: ${machine.messidor2_root}/images
+messidor2_output_dir: ${machine.output_root}/preprocessed/messidor2_${size}
+# APTOS 2019, for H4 (preregistration/analysis_plan_P1.md, section 7).
+aptos2019_images_dir: ${machine.aptos2019_root}/train_images
+aptos2019_labels: ${machine.aptos2019_root}/train.csv
+# Not under preprocessed/, which is read-only (chmod a-w) to freeze the EyePACS and Messidor-2 caches.
+aptos2019_output_dir: ${machine.output_root}/preprocessed_ext/aptos2019_${size}
+workers: 8
+validation: true
+# The validation sample comes only from the train partition of this proposal.
+validation_per_stratum: {Good: 65, Usable: 65, Reject: 70}
+grid_images_per_stratum: 24
+eyeq_first: true
+eyeq_fractions: {train: 0.30, val: 0.10, calib_T: 0.05, calib_C: 0.15, test: 0.30, reserved_p4: 0.10}
+other_fractions: {train: 0.85, reserved_p4: 0.15}
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/preprocess/${now:%Y%m%d_%H%M%S}

@@ -1,0 +1,21 @@
+# Patient groups from the version 3 duplicate audit (scripts/link_components.py).
+defaults:
+  - machine: example
+  - _self_
+
+debug: false
+eyepacs_records: ${machine.output_root}/preprocessed/eyepacs_512/records.csv
+candidate_pairs: ${machine.output_root}/audit/duplicates_v3/candidate_pairs_v2.csv
+output_dir: ${machine.output_root}/audit/duplicates_v3/components
+min_cells: 14
+min_inliers: 20
+# Against chains of camera artefacts.
+max_patients: 3
+max_images: 12
+strict_cells: 16
+sensitivity_cells: [12, 14, 16]
+mosaic_components: 10
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/link_components/${now:%Y%m%d_%H%M%S}

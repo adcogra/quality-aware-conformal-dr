@@ -1,0 +1,52 @@
+# Training of one P1 model (scripts/train.py).
+defaults:
+  - machine: example
+  - data: eyepacs
+  - _self_
+
+debug: false
+experiment: p1_train
+regime: a              # a: standard augmentation; b: + retdeg; c: + retdeg + quality head
+member: 0              # ensemble member, 0-4: its seed is ensemble_seeds[member]
+mc_dropout: false      # the MC-dropout member of regime (c), seeded with mc_dropout_seed
+# Pre-registered before the first base run and never changed afterwards. The same five seeds for every regime.
+ensemble_seeds: [20261107, 31415926, 27182818, 16180339, 14142135]
+mc_dropout_seed: 17320508
+seed: null             # set from ensemble_seeds or mc_dropout_seed at start-up
+backbone: convnext_tiny.fb_in22k_ft_in1k
+pretrained: true
+size: 512
+epochs: 12
+warmup_epochs: 1
+batch_size: 32
+workers: 4
+lr: 5.0e-5            # pre-registered decision rule (scripts/lr_decision.py)
+weight_decay: 0.05
+head_dropout: 0.0      # 0.2 for the MC-dropout member (set by mc_dropout)
+mc_dropout_p: 0.2
+quality_loss_weight: 0.5
+# Standard augmentation of every regime, pre-registered: horizontal flip
+# (p 0.5), vertical flip (p 0.5), rotation in +-10 degrees, square crop of 90-100% of the
+# area resized back, brightness, contrast and saturation x U(0.9, 1.1). No blur, noise or
+# vignetting: those belong to retdeg.
+augmentation:
+  horizontal_flip: true
+  vertical_flip: true
+  rotation_deg: 10.0
+  crop_scale: [0.9, 1.0]
+  brightness: 0.1
+  contrast: 0.1
+  saturation: 0.1
+retdeg:
+  config: calibrated   # frozen calibrated configuration
+  fraction: 0.5
+  level_mix: {mild: 0.50, moderate: 0.35, severe: 0.15}
+  exclude_families: [] # degradation families left out of training (none in the paper)
+# Also write _SUCCESS in the job folder (one run per job); the debug job sets it to false.
+job_success: true
+output_dir: ${machine.output_root}/runs/${experiment}
+records: ${machine.output_root}/runs/records.csv
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/train/${now:%Y%m%d_%H%M%S}

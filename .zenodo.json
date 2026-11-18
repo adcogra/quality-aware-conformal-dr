@@ -1,0 +1,37 @@
+{
+  "title": "Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening (code)",
+  "upload_type": "software",
+  "description": "Code, pre-registered analysis plan (Spanish original with an unofficial English translation and a timeline) and aggregated results of a study on the robustness and uncertainty of a referable diabetic retinopathy classifier under acquisition degradations. Includes retdeg, a calibrated, cause-driven simulator of fundus acquisition degradations. No images, labels, model weights or per-image predictions are included; the datasets must be obtained from their official sources.",
+  "creators": [
+    {
+      "name": "Colomer, Adrián",
+      "orcid": "0000-0002-7616-6029",
+      "affiliation": "HUMAN-tech, Universitat Politècnica de València"
+    },
+    {
+      "name": "Antón, Alfonso",
+      "orcid": "0000-0001-8849-4129",
+      "affiliation": "Institut Català de la Retina, Barcelona; Department of Ophthalmology, Universitat Internacional de Catalunya, Barcelona"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "diabetic retinopathy",
+    "conformal prediction",
+    "image quality",
+    "uncertainty quantification",
+    "data augmentation",
+    "fundus photography",
+    "pre-registration"
+  ],
+  "notes": "Code under the MIT licence; preregistration/, results/ and data_splits/ under CC BY 4.0 (see LICENSE-data.md).",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/adcogra/quality-aware-conformal-dr",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

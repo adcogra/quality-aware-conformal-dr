@@ -1,0 +1,21 @@
+analysis_status,temperature,logits,family,contrast,order,criterion,low_95,high_95,met,confirmatory,accepted,p_bootstrap,rank,adjusted_level,low_adjusted,high_adjusted,met_adjusted
+added after test opening; exploratory,True,float32,H1 (fixed sequence),b-a Usable+Reject (gain),1.0,lower_gt 0.0,0.002307712675244406,0.010107145902107218,True,True,True,,,,,,
+added after test opening; exploratory,True,float32,H1 (fixed sequence),b-a Good (non-inferiority),2.0,lower_gt -0.01,-0.0032513485863705253,0.0032625118110504187,True,True,True,,,,,,
+added after test opening; exploratory,True,float32,H1 (fixed sequence),c-a Usable+Reject (gain),3.0,lower_gt 0.0,-0.004374202437169427,0.00417144170106789,False,True,False,,,,,,
+added after test opening; exploratory,True,float32,H1 (fixed sequence),c-a Good (non-inferiority),4.0,lower_gt -0.01,-0.0033071826045863355,0.0038030558814360744,True,False,False,,,,,,
+added after test opening; exploratory,True,float32,"H3 LAC (regime c, conditional on calib_C)",H3a marginal,1.0,upper_lt 0.9,0.8118927579721809,0.8496901605105847,True,True,True,,,,,,
+added after test opening; exploratory,True,float32,"H3 LAC (regime c, conditional on calib_C)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8904237907852733,0.9211356220479074,True,True,True,,,,,,
+added after test opening; exploratory,True,float32,"H3 LAC (regime c, conditional on calib_C)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8848787725073428,0.9163789649783178,True,True,True,,,,,,
+added after test opening; exploratory,True,float32,H2 (regime c),real (EyeQ),,lower_gt 0.0,0.2146169021643987,0.2566810139316852,,,True,0.0,1.0,0.9833333333333333,0.20986820687941432,0.26231182480542636,True
+added after test opening; exploratory,True,float32,H2 (regime c),synthetic (level),,lower_gt 0.0,0.10676202221945721,0.1352171096422083,,,True,0.0,2.0,0.975,0.10422050535119838,0.1378177540285075,True
+added after test opening; exploratory,True,float32,H2 (regime c),epistemic minus aleatoric (EyeQ),,lower_gt 0.0,-0.11883881270041596,-0.09087666787536337,,,False,1.0,3.0,0.95,-0.11883881270041596,-0.09087666787536337,False
+added after test opening; exploratory,False,float32,H1 (fixed sequence),b-a Usable+Reject (gain),1.0,lower_gt 0.0,0.002103758315478584,0.009925931382865532,True,True,True,,,,,,
+added after test opening; exploratory,False,float32,H1 (fixed sequence),b-a Good (non-inferiority),2.0,lower_gt -0.01,-0.0032070242546714616,0.0032239523347447016,True,True,True,,,,,,
+added after test opening; exploratory,False,float32,H1 (fixed sequence),c-a Usable+Reject (gain),3.0,lower_gt 0.0,-0.0045786591712019716,0.0038215341923618688,False,True,False,,,,,,
+added after test opening; exploratory,False,float32,H1 (fixed sequence),c-a Good (non-inferiority),4.0,lower_gt -0.01,-0.003438632659143026,0.0036873717495427864,True,False,False,,,,,,
+added after test opening; exploratory,False,float32,"H3 LAC (regime c, conditional on calib_C)",H3a marginal,1.0,upper_lt 0.9,0.8130764504827287,0.850314756753544,True,True,True,,,,,,
+added after test opening; exploratory,False,float32,"H3 LAC (regime c, conditional on calib_C)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8911000382250635,0.9219518732114064,True,True,True,,,,,,
+added after test opening; exploratory,False,float32,"H3 LAC (regime c, conditional on calib_C)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8857314921027089,0.9170731989816533,True,True,True,,,,,,
+added after test opening; exploratory,False,float32,H2 (regime c),real (EyeQ),,lower_gt 0.0,0.22345915912642428,0.2655626545652812,,,True,0.0,1.0,0.9833333333333333,0.21869434630947948,0.2709417785591821,True
+added after test opening; exploratory,False,float32,H2 (regime c),synthetic (level),,lower_gt 0.0,0.14136819757832478,0.16935672733135676,,,True,0.0,2.0,0.975,0.13852582598257066,0.17240486295446122,True
+added after test opening; exploratory,False,float32,H2 (regime c),epistemic minus aleatoric (EyeQ),,lower_gt 0.0,-0.1075239518815503,-0.08214502832729453,,,False,1.0,3.0,0.95,-0.1075239518815503,-0.08214502832729453,False

@@ -1,0 +1,13 @@
+analysis_status,regime,set,stratum,auc,low,high,n,positives,level
+added after test opening; exploratory,a,test_good@none,Good@none,0.9531654472557922,0.9436407676702997,0.9622477800574164,4918,839,none
+added after test opening; exploratory,a,test_good@mild,Good@mild,0.9311082286930851,0.9195655646745432,0.9415058884385836,4918,839,mild
+added after test opening; exploratory,a,test_good@moderate,Good@moderate,0.8944055149182665,0.8799406661719608,0.9078328528007098,4918,839,moderate
+added after test opening; exploratory,a,test_good@severe,Good@severe,0.6863591855841177,0.6662188376581216,0.7057172873838935,4918,839,severe
+added after test opening; exploratory,b,test_good@none,Good@none,0.953240251165816,0.9427886103547325,0.962597664238971,4918,839,none
+added after test opening; exploratory,b,test_good@mild,Good@mild,0.9401191778232121,0.9285114551075786,0.9505550148085173,4918,839,mild
+added after test opening; exploratory,b,test_good@moderate,Good@moderate,0.9202172469180643,0.9061743756830312,0.9325188241734705,4918,839,moderate
+added after test opening; exploratory,b,test_good@severe,Good@severe,0.7581122064494412,0.7395251160383643,0.7770116708786092,4918,839,severe
+added after test opening; exploratory,c,test_good@none,Good@none,0.9533650217501134,0.9435887547367213,0.9623998161413245,4918,839,none
+added after test opening; exploratory,c,test_good@mild,Good@mild,0.9383311890519802,0.9262189682382542,0.948483809249118,4918,839,mild
+added after test opening; exploratory,c,test_good@moderate,Good@moderate,0.9206310060453832,0.907640026331047,0.9326351475756974,4918,839,moderate
+added after test opening; exploratory,c,test_good@severe,Good@severe,0.7581303230214,0.739283484312074,0.7774068217856377,4918,839,severe

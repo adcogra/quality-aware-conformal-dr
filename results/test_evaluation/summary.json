@@ -1,0 +1,144 @@
+{
+ "eval": "test",
+ "phase4": true,
+ "n_boot": 2000,
+ "h3_delta": 0.03,
+ "h1_margin": 0.01,
+ "temperatures": {
+  "a": 0.9163462347918184,
+  "b": 1.0211790738674076,
+  "c": 1.0973075307141023
+ },
+ "external": "messidor2",
+ "runs": {
+  "a": [
+   "<outputs>/runs/p1_lr5e-5/regime_a_member0_seed20261107/20261110_213031_b328fc68_regime_a_member0_seed20261107",
+   "<outputs>/runs/p1_core/regime_a_member1_seed31415926/20261111_114227_b2d6487f_train_regime_a_member1_10",
+   "<outputs>/runs/p1_core/regime_a_member2_seed27182818/20261111_122859_b2d6487f_train_regime_a_member2_10",
+   "<outputs>/runs/p1_core/regime_a_member3_seed16180339/20261111_134720_b2d6487f_train_regime_a_member3_10",
+   "<outputs>/runs/p1_core/regime_a_member4_seed14142135/20261111_143353_b2d6487f_train_regime_a_member4_10"
+  ],
+  "b": [
+   "<outputs>/runs/p1_core/regime_b_member0_seed20261107/20261110_230234_becc1afb_regime_b_member0_seed20261107",
+   "<outputs>/runs/p1_core/regime_b_member1_seed31415926/20261111_114357_b2d6487f_train_regime_b_member1_10",
+   "<outputs>/runs/p1_core/regime_b_member2_seed27182818/20261111_125431_b2d6487f_train_regime_b_member2_10",
+   "<outputs>/runs/p1_core/regime_b_member3_seed16180339/20261111_140651_b2d6487f_train_regime_b_member3_10",
+   "<outputs>/runs/p1_core/regime_b_member4_seed14142135/20261111_151818_b2d6487f_train_regime_b_member4_10"
+  ],
+  "c": [
+   "<outputs>/runs/p1_core/regime_c_member0_seed20261107/20261111_000928_becc1afb_regime_c_member0_seed20261107",
+   "<outputs>/runs/p1_core/regime_c_member1_seed31415926/20261111_114529_b2d6487f_train_regime_c_member1_10",
+   "<outputs>/runs/p1_core/regime_c_member2_seed27182818/20261111_125602_b2d6487f_train_regime_c_member2_11",
+   "<outputs>/runs/p1_core/regime_c_member3_seed16180339/20261111_140823_b2d6487f_train_regime_c_member3_10",
+   "<outputs>/runs/p1_core/regime_c_member4_seed14142135/20261111_160807_b2d6487f_regime_c_member4_seed14142135"
+  ]
+ },
+ "mc_runs": {
+  "c": [
+   "<outputs>/runs/p1_core/regime_c_mc_member0_seed17320508/20261111_171953_b2d6487f_regime_c_mc_member0_seed17320508"
+  ]
+ },
+ "epochs": {
+  "a": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "b": [
+   2,
+   2,
+   3,
+   2,
+   3
+  ],
+  "c": [
+   3,
+   6,
+   6,
+   3,
+   5
+  ]
+ },
+ "degraded_set": {
+  "dir": "<outputs>/eval_phase4/test_7885d367/degraded_test_good_seed20261111",
+  "manifest_sha256": "894c78beec16d09c898f8c70e4bb1f3b34ca1f45003ca09abccd65981e83dff9",
+  "visible_fraction_mean": {
+   "mild": 0.9962,
+   "moderate": 0.9941,
+   "severe": 0.9596
+  },
+  "visible_fraction_below_half": {
+   "mild": 0.0,
+   "moderate": 0.0,
+   "severe": 0.0012
+  }
+ },
+ "pose_stress_set": {
+  "dir": "<outputs>/eval_phase4/test_7885d367/pose_stress_test_good_seed20261111",
+  "manifest_sha256": "36bb9aed46eac043f0778e4eb20cba0e8a1f6bec6045f78b1367149babf1fd0f",
+  "visible_fraction_mean": {
+   "mild": 1.0,
+   "moderate": 0.9363,
+   "severe": 0.5767
+  }
+ },
+ "h1_power_inputs": {
+  "auc_good": {
+   "a": 0.9531657394585658,
+   "b": 0.9532405433685895
+  },
+  "within_class_corr": 0.955999349420374,
+  "corr_by_class": [
+   0.9488116618286798,
+   0.990944018891794
+  ],
+  "n_good": 4918
+ },
+ "predicted_stratum_counts": {
+  "calib_C": {
+   "Good": 3470,
+   "Usable": 1606,
+   "Reject": 1092
+  },
+  "test": {
+   "Good": 6752,
+   "Usable": 3211,
+   "Reject": 2179
+  },
+  "messidor2": {
+   "Good": 1574,
+   "Usable": 156,
+   "Reject": 14
+  }
+ },
+ "n": {
+  "calib_T": 2048,
+  "calib_C": 6168,
+  "test": 12142,
+  "test_good@none": 4918,
+  "test_good@mild": 4918,
+  "test_good@moderate": 4918,
+  "test_good@severe": 4918,
+  "test_good@pose_mild": 4918,
+  "test_good@pose_moderate": 4918,
+  "test_good@pose_severe": 4918,
+  "messidor2": 1744
+ },
+ "timings_seconds": {
+  "degraded_sets": 2206.7,
+  "inference": 1771.5,
+  "probabilities": 10.0,
+  "auc_bootstrap": 270.2,
+  "conformal": 2.1,
+  "h3_bootstrap": 36.6,
+  "h2": 84.0,
+  "pose_stress": 169.7,
+  "sensitivity": 303.0,
+  "external": 33.7,
+  "tables": 2.9
+ },
+ "seconds": 4894.4,
+ "commit": "7885d367651a15be4f62691baafc96262c7a7386"
+}

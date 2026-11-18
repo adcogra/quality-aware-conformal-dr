@@ -1,0 +1,33 @@
+# Patient-level partition proposal. Only freeze with `freeze=true`, after approval.
+defaults:
+  - machine: example
+  - _self_
+
+seed: 20261107
+labels_dir: data/labels
+freeze: false
+# Patients linked by confirmed duplicates (scripts/audit_duplicates.py); null for none.
+links_path: null
+manifest_path: splits/eyepacs_manifest.csv
+debug_manifest_path: splits/eyepacs_debug_manifest.csv
+# Label-free list for git (image, patient, partition, debug_partition). The two manifests
+# above carry Kaggle labels: on freeze they are written outside the repository.
+partitions_path: splits/eyepacs_partitions.csv
+max_prevalence_change_points: 1.0
+# Supplementary tables of the freeze (rule, moves, prevalence); null to skip.
+report_dir: null
+debug_images: 2000
+eyeq_fractions:
+  train: 0.30
+  val: 0.10
+  calib_T: 0.05
+  calib_C: 0.15
+  test: 0.30
+  reserved_p4: 0.10
+other_fractions:
+  train: 0.85
+  reserved_p4: 0.15
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/build_manifest/${now:%Y%m%d_%H%M%S}

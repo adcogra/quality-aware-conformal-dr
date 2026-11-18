@@ -1,0 +1,36 @@
+analysis_status,dataset,eyeq,grade,n,total
+added after test opening; exploratory,eyepacs_test,all,0,8810,12142
+added after test opening; exploratory,eyepacs_test,all,1,889,12142
+added after test opening; exploratory,eyepacs_test,all,2,1827,12142
+added after test opening; exploratory,eyepacs_test,all,3,335,12142
+added after test opening; exploratory,eyepacs_test,all,4,281,12142
+added after test opening; exploratory,eyepacs_test,Good,0,3604,4918
+added after test opening; exploratory,eyepacs_test,Good,1,475,4918
+added after test opening; exploratory,eyepacs_test,Good,2,694,4918
+added after test opening; exploratory,eyepacs_test,Good,3,118,4918
+added after test opening; exploratory,eyepacs_test,Good,4,27,4918
+added after test opening; exploratory,eyepacs_test,Usable,0,1370,1893
+added after test opening; exploratory,eyepacs_test,Usable,1,123,1893
+added after test opening; exploratory,eyepacs_test,Usable,2,285,1893
+added after test opening; exploratory,eyepacs_test,Usable,3,66,1893
+added after test opening; exploratory,eyepacs_test,Usable,4,49,1893
+added after test opening; exploratory,eyepacs_test,Reject,0,1120,1645
+added after test opening; exploratory,eyepacs_test,Reject,1,70,1645
+added after test opening; exploratory,eyepacs_test,Reject,2,302,1645
+added after test opening; exploratory,eyepacs_test,Reject,3,50,1645
+added after test opening; exploratory,eyepacs_test,Reject,4,103,1645
+added after test opening; exploratory,eyepacs_test,no EyeQ,0,2716,3686
+added after test opening; exploratory,eyepacs_test,no EyeQ,1,221,3686
+added after test opening; exploratory,eyepacs_test,no EyeQ,2,546,3686
+added after test opening; exploratory,eyepacs_test,no EyeQ,3,101,3686
+added after test opening; exploratory,eyepacs_test,no EyeQ,4,102,3686
+added after test opening; exploratory,messidor2,,0,1017,1744
+added after test opening; exploratory,messidor2,,1,270,1744
+added after test opening; exploratory,messidor2,,2,347,1744
+added after test opening; exploratory,messidor2,,3,75,1744
+added after test opening; exploratory,messidor2,,4,35,1744
+added after test opening; exploratory,aptos2019,,0,1805,3662
+added after test opening; exploratory,aptos2019,,1,370,3662
+added after test opening; exploratory,aptos2019,,2,999,3662
+added after test opening; exploratory,aptos2019,,3,193,3662
+added after test opening; exploratory,aptos2019,,4,295,3662

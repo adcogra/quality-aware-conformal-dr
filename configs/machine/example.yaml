@@ -1,0 +1,10 @@
+# Machine configuration: set these paths for your system (see docs/REPRODUCE.md).
+name: example
+data_root: /path/to/data                      # raw datasets
+eyepacs_root: /path/to/data/eyepacs           # Kaggle Diabetic Retinopathy Detection
+messidor2_root: /path/to/data/messidor2       # Messidor-2 images and messidor-2.csv, Krause grades
+aptos2019_root: /path/to/data/aptos2019       # APTOS 2019 Blindness Detection (train)
+output_root: /path/to/outputs                 # preprocessed images, runs, evaluation outputs
+splits_dir: /path/to/outputs/splits           # partition manifests
+mlflow_uri: null                              # null: a local SQLite store under output_root
+repo_root: /path/to/quality-aware-conformal-dr

@@ -1,0 +1,131 @@
+check,value,expected,abs_diff,ok
+H1 b-a low (Usable+Reject) [core]: point vs its table,0.006170538783285662,0.006170538783285662,0.0,True
+H1 b-a low (Usable+Reject) [core]: low vs its table,0.002307712675244406,0.002307712675244406,0.0,True
+H1 b-a low (Usable+Reject) [core]: high vs its table,0.010107145902107218,0.010107145902107218,0.0,True
+H1 b-a low (Usable+Reject) [s2]: point vs its table,0.0017790158088724084,0.0017790158088724084,0.0,True
+H1 b-a low (Usable+Reject) [s2]: low vs its table,-0.002597738425738466,-0.002597738425738466,0.0,True
+H1 b-a low (Usable+Reject) [s2]: high vs its table,0.0060911123308816165,0.0060911123308816165,0.0,True
+H1 b-a low (Usable+Reject) [s3]: point vs its table,0.003099872927442293,0.003099872927442293,0.0,True
+H1 b-a low (Usable+Reject) [s3]: low vs its table,-0.0004186221055268693,-0.0004186221055268693,0.0,True
+H1 b-a low (Usable+Reject) [s3]: high vs its table,0.0066595792994695755,0.0066595792994695755,0.0,True
+H1 b-a low (Usable+Reject): point = mean of the three tables,0.0036831425065334544,0.0036831425065334544,0.0,True
+H1 b-a Good [core]: point vs its table,7.480391002379072e-05,7.480391002379072e-05,0.0,True
+H1 b-a Good [core]: low vs its table,-0.0032513485863705253,-0.0032513485863705253,0.0,True
+H1 b-a Good [core]: high vs its table,0.0032625118110504187,0.0032625118110504187,0.0,True
+H1 b-a Good [s2]: point vs its table,0.00366656040225799,0.00366656040225799,0.0,True
+H1 b-a Good [s2]: low vs its table,0.0005397210962796386,0.0005397210962796386,0.0,True
+H1 b-a Good [s2]: high vs its table,0.006785420371000886,0.006785420371000886,0.0,True
+H1 b-a Good [s3]: point vs its table,-0.0005619059334988075,-0.0005619059334988075,0.0,True
+H1 b-a Good [s3]: low vs its table,-0.0039459334537972285,-0.0039459334537972285,0.0,True
+H1 b-a Good [s3]: high vs its table,0.0024944955107502496,0.0024944955107502496,0.0,True
+H1 b-a Good: point = mean of the three tables,0.0010598194595943244,0.0010598194595943244,0.0,True
+H1 c-a low (Usable+Reject) [core]: point vs its table,4.3156717735470806e-05,4.3156717735470806e-05,0.0,True
+H1 c-a low (Usable+Reject) [core]: low vs its table,-0.004374202437169427,-0.004374202437169427,0.0,True
+H1 c-a low (Usable+Reject) [core]: high vs its table,0.00417144170106789,0.00417144170106789,0.0,True
+H1 c-a low (Usable+Reject) [s2]: point vs its table,-0.0014760469318406688,-0.0014760469318406688,0.0,True
+H1 c-a low (Usable+Reject) [s2]: low vs its table,-0.0063751185645489344,-0.0063751185645489344,0.0,True
+H1 c-a low (Usable+Reject) [s2]: high vs its table,0.0033046881203376314,0.0033046881203376314,0.0,True
+H1 c-a low (Usable+Reject) [s3]: point vs its table,-0.0009001881022595581,-0.0009001881022595581,0.0,True
+H1 c-a low (Usable+Reject) [s3]: low vs its table,-0.005177503264708657,-0.005177503264708657,0.0,True
+H1 c-a low (Usable+Reject) [s3]: high vs its table,0.0032631813621508557,0.0032631813621508557,0.0,True
+H1 c-a low (Usable+Reject): point = mean of the three tables,-0.0007776927721215854,-0.0007776927721215854,0.0,True
+H1 c-a Good [core]: point vs its table,0.0001992822915476422,0.0001992822915476422,0.0,True
+H1 c-a Good [core]: low vs its table,-0.0033071826045863355,-0.0033071826045863355,0.0,True
+H1 c-a Good [core]: high vs its table,0.0038030558814360744,0.0038030558814360744,0.0,True
+H1 c-a Good [s2]: point vs its table,0.0009984568771529423,0.0009984568771529423,0.0,True
+H1 c-a Good [s2]: low vs its table,-0.0029330529044996234,-0.0029330529044996234,0.0,True
+H1 c-a Good [s2]: high vs its table,0.0050559620204107735,0.0050559620204107735,0.0,True
+H1 c-a Good [s3]: point vs its table,-0.0013628337357453058,-0.0013628337357453058,0.0,True
+H1 c-a Good [s3]: low vs its table,-0.005333690132079016,-0.005333690132079016,0.0,True
+H1 c-a Good [s3]: high vs its table,0.002499044015720759,0.002499044015720759,0.0,True
+H1 c-a Good: point = mean of the three tables,-5.5031522348240415e-05,-5.5031522348240415e-05,0.0,True
+H3 a marginal [core]: coverage vs its table,0.8370820668693009,0.8370820668693009,0.0,True
+H3 a marginal [s2]: coverage vs its table,0.843161094224924,0.843161094224924,0.0,True
+H3 a marginal [s3]: coverage vs its table,0.843161094224924,0.843161094224924,0.0,True
+H3 a marginal: point = mean of the three tables,0.8411347517730497,0.8411347517730497,0.0,True
+H3 a mondrian_eyeq [core]: coverage vs its table,0.9069908814589666,0.9069908814589666,0.0,True
+H3 a mondrian_eyeq [s2]: coverage vs its table,0.8984802431610942,0.8984802431610942,0.0,True
+H3 a mondrian_eyeq [s3]: coverage vs its table,0.9063829787234042,0.9063829787234042,0.0,True
+H3 a mondrian_eyeq: point = mean of the three tables,0.903951367781155,0.903951367781155,0.0,True
+H3 a mondrian_pred [core]: coverage vs its table,0.8996960486322189,0.8996960486322189,0.0,True
+H3 a mondrian_pred [s2]: coverage vs its table,0.8954407294832827,0.8954407294832827,0.0,True
+H3 a mondrian_pred [s3]: coverage vs its table,0.8954407294832827,0.8954407294832827,0.0,True
+H3 a mondrian_pred: point = mean of the three tables,0.8968591691995949,0.8968591691995949,0.0,True
+H3 b marginal [core]: coverage vs its table,0.8376899696048632,0.8376899696048632,0.0,True
+H3 b marginal [s2]: coverage vs its table,0.8346504559270517,0.8346504559270517,0.0,True
+H3 b marginal [s3]: coverage vs its table,0.8316109422492401,0.8316109422492401,0.0,True
+H3 b marginal: point = mean of the three tables,0.8346504559270516,0.8346504559270516,0.0,True
+H3 b mondrian_eyeq [core]: coverage vs its table,0.9045592705167174,0.9045592705167174,0.0,True
+H3 b mondrian_eyeq [s2]: coverage vs its table,0.903951367781155,0.903951367781155,0.0,True
+H3 b mondrian_eyeq [s3]: coverage vs its table,0.9027355623100304,0.9027355623100304,0.0,True
+H3 b mondrian_eyeq: point = mean of the three tables,0.9037487335359676,0.9037487335359676,0.0,True
+H3 b mondrian_pred [core]: coverage vs its table,0.8972644376899696,0.8972644376899696,0.0,True
+H3 b mondrian_pred [s2]: coverage vs its table,0.8948328267477204,0.8948328267477204,0.0,True
+H3 b mondrian_pred [s3]: coverage vs its table,0.9003039513677812,0.9003039513677812,0.0,True
+H3 b mondrian_pred: point = mean of the three tables,0.8974670719351571,0.8974670719351571,0.0,True
+H3 c marginal [core]: coverage vs its table,0.8316109422492401,0.8316109422492401,0.0,True
+H3 c marginal [s2]: coverage vs its table,0.8395136778115502,0.8395136778115502,0.0,True
+H3 c marginal [s3]: coverage vs its table,0.8328267477203647,0.8328267477203647,0.0,True
+H3 c marginal: point = mean of the three tables,0.8346504559270517,0.8346504559270517,0.0,True
+H3 c mondrian_eyeq [core]: coverage vs its table,0.9063829787234042,0.9063829787234042,0.0,True
+H3 c mondrian_eyeq [s2]: coverage vs its table,0.902127659574468,0.902127659574468,0.0,True
+H3 c mondrian_eyeq [s3]: coverage vs its table,0.9088145896656535,0.9088145896656535,0.0,True
+H3 c mondrian_eyeq: point = mean of the three tables,0.905775075987842,0.905775075987842,0.0,True
+H3 c mondrian_pred [core]: coverage vs its table,0.9015197568389057,0.9015197568389057,0.0,True
+H3 c mondrian_pred [s2]: coverage vs its table,0.8984802431610942,0.8984802431610942,0.0,True
+H3 c mondrian_pred [s3]: coverage vs its table,0.8996960486322189,0.8996960486322189,0.0,True
+H3 c mondrian_pred: point = mean of the three tables,0.8998986828774062,0.8998986828774062,0.0,True
+H3 a marginal [core]: low_95 vs its sequences.csv,0.8176859115385934,0.8176859115385934,0.0,True
+H3 a marginal [core]: high_95 vs its sequences.csv,0.8555825952250976,0.8555825952250976,0.0,True
+H3 a mondrian_eyeq [core]: low_95 vs its sequences.csv,0.891905647027371,0.891905647027371,0.0,True
+H3 a mondrian_eyeq [core]: high_95 vs its sequences.csv,0.921335086049013,0.921335086049013,0.0,True
+H3 a mondrian_pred [core]: low_95 vs its sequences.csv,0.8838181654847563,0.8838181654847563,0.0,True
+H3 a mondrian_pred [core]: high_95 vs its sequences.csv,0.9143869609869325,0.9143869609869325,0.0,True
+H3 b marginal [core]: low_95 vs its sequences.csv,0.8177357342505792,0.8177357342505792,0.0,True
+H3 b marginal [core]: high_95 vs its sequences.csv,0.8565563844250501,0.8565563844250501,0.0,True
+H3 b mondrian_eyeq [core]: low_95 vs its sequences.csv,0.8885375765545513,0.8885375765545513,0.0,True
+H3 b mondrian_eyeq [core]: high_95 vs its sequences.csv,0.9199755742468649,0.9199755742468649,0.0,True
+H3 b mondrian_pred [core]: low_95 vs its sequences.csv,0.8805213520177627,0.8805213520177627,0.0,True
+H3 b mondrian_pred [core]: high_95 vs its sequences.csv,0.9124405412517206,0.9124405412517206,0.0,True
+H3 c marginal [core]: low_95 vs its sequences.csv,0.8118927579721809,0.8118927579721809,0.0,True
+H3 c marginal [core]: high_95 vs its sequences.csv,0.8496901605105847,0.8496901605105847,0.0,True
+H3 c mondrian_eyeq [core]: low_95 vs its sequences.csv,0.8904237907852733,0.8904237907852733,0.0,True
+H3 c mondrian_eyeq [core]: high_95 vs its sequences.csv,0.9211356220479074,0.9211356220479074,0.0,True
+H3 c mondrian_pred [core]: low_95 vs its sequences.csv,0.8848787725073428,0.8848787725073428,0.0,True
+H3 c mondrian_pred [core]: high_95 vs its sequences.csv,0.9163789649783178,0.9163789649783178,0.0,True
+H3 a marginal [s2]: low_95 vs its sequences.csv,0.8237709399636395,0.8237709399636395,0.0,True
+H3 a marginal [s2]: high_95 vs its sequences.csv,0.8615752160341565,0.8615752160341565,0.0,True
+H3 a mondrian_eyeq [s2]: low_95 vs its sequences.csv,0.8826769070607099,0.8826769070607099,0.0,True
+H3 a mondrian_eyeq [s2]: high_95 vs its sequences.csv,0.9133938992419505,0.9133938992419505,0.0,True
+H3 a mondrian_pred [s2]: low_95 vs its sequences.csv,0.8796184493538313,0.8796184493538313,0.0,True
+H3 a mondrian_pred [s2]: high_95 vs its sequences.csv,0.9103097993622892,0.9103097993622892,0.0,True
+H3 b marginal [s2]: low_95 vs its sequences.csv,0.8157489104634422,0.8157489104634422,0.0,True
+H3 b marginal [s2]: high_95 vs its sequences.csv,0.8525502990374041,0.8525502990374041,0.0,True
+H3 b mondrian_eyeq [s2]: low_95 vs its sequences.csv,0.8880478517844965,0.8880478517844965,0.0,True
+H3 b mondrian_eyeq [s2]: high_95 vs its sequences.csv,0.9183551321080918,0.9183551321080918,0.0,True
+H3 b mondrian_pred [s2]: low_95 vs its sequences.csv,0.8784910567994125,0.8784910567994125,0.0,True
+H3 b mondrian_pred [s2]: high_95 vs its sequences.csv,0.9099179227032466,0.9099179227032466,0.0,True
+H3 c marginal [s2]: low_95 vs its sequences.csv,0.8204477615452935,0.8204477615452935,0.0,True
+H3 c marginal [s2]: high_95 vs its sequences.csv,0.8578721555191284,0.8578721555191284,0.0,True
+H3 c mondrian_eyeq [s2]: low_95 vs its sequences.csv,0.8853956458218899,0.8853956458218899,0.0,True
+H3 c mondrian_eyeq [s2]: high_95 vs its sequences.csv,0.9172949093900029,0.9172949093900029,0.0,True
+H3 c mondrian_pred [s2]: low_95 vs its sequences.csv,0.881626807017013,0.881626807017013,0.0,True
+H3 c mondrian_pred [s2]: high_95 vs its sequences.csv,0.9136907798833819,0.9136907798833819,0.0,True
+H3 a marginal [s3]: low_95 vs its sequences.csv,0.8238007513632328,0.8238007513632328,0.0,True
+H3 a marginal [s3]: high_95 vs its sequences.csv,0.861576660459342,0.861576660459342,0.0,True
+H3 a mondrian_eyeq [s3]: low_95 vs its sequences.csv,0.8906148387672976,0.8906148387672976,0.0,True
+H3 a mondrian_eyeq [s3]: high_95 vs its sequences.csv,0.9215342169074215,0.9215342169074215,0.0,True
+H3 a mondrian_pred [s3]: low_95 vs its sequences.csv,0.8787305652031958,0.8787305652031958,0.0,True
+H3 a mondrian_pred [s3]: high_95 vs its sequences.csv,0.9109430379200045,0.9109430379200045,0.0,True
+H3 b marginal [s3]: low_95 vs its sequences.csv,0.8120719668908841,0.8120719668908841,0.0,True
+H3 b marginal [s3]: high_95 vs its sequences.csv,0.8502072232089994,0.8502072232089994,0.0,True
+H3 b mondrian_eyeq [s3]: low_95 vs its sequences.csv,0.8872875580590096,0.8872875580590096,0.0,True
+H3 b mondrian_eyeq [s3]: high_95 vs its sequences.csv,0.9177920366846877,0.9177920366846877,0.0,True
+H3 b mondrian_pred [s3]: low_95 vs its sequences.csv,0.8850712999878352,0.8850712999878352,0.0,True
+H3 b mondrian_pred [s3]: high_95 vs its sequences.csv,0.9152464833189745,0.9152464833189745,0.0,True
+H3 c marginal [s3]: low_95 vs its sequences.csv,0.8134361596372605,0.8134361596372605,0.0,True
+H3 c marginal [s3]: high_95 vs its sequences.csv,0.851479223986269,0.851479223986269,0.0,True
+H3 c mondrian_eyeq [s3]: low_95 vs its sequences.csv,0.8933560606060605,0.8933560606060605,0.0,True
+H3 c mondrian_eyeq [s3]: high_95 vs its sequences.csv,0.9230780430984276,0.9230780430984276,0.0,True
+H3 c mondrian_pred [s3]: low_95 vs its sequences.csv,0.8839146799596532,0.8839146799596532,0.0,True
+H3 c mondrian_pred [s3]: high_95 vs its sequences.csv,0.9144102805403228,0.9144102805403228,0.0,True

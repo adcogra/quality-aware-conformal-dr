@@ -1,0 +1,3 @@
+stratum,n_images,n_referable,missed_mondrian_pred,missed_mondrian_pred_x_class,both_miss,only_mondrian_pred_misses,only_x_class_misses,difference,n_clusters,low,high
+Reject,216,131,0.015267175572519083,0.0,0,2,0,-0.015267175572519083,215,-0.03875968992248062,0.0
+Usable,1149,532,0.0018796992481203006,0.0,0,1,0,-0.0018796992481203006,1091,-0.005791785844977334,0.0

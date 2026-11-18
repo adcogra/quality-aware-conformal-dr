@@ -1,0 +1,110 @@
+# Parameters of the degradation model.
+#
+# ALL VALUES ARE INITIAL ASSUMPTIONS, chosen by visual inspection. They are NOT calibrated
+# against a fundus camera and must be reviewed by an ophthalmologist. See PARAMETERS.md.
+# Radii and lengths marked "frac" are fractions of the field-of-view radius.
+model:
+  # Tilt contributes to decentration: effective offset = delta + theta * theta_to_mm.
+  theta_to_mm: 0.12
+  decentration_tolerance_mm: 0.3
+
+  vignetting:
+    pupil_ref_mm: 4.5        # darkening starts below this pupil diameter
+    radius_frac: 0.75        # where the darkening ramp is centred
+    width_frac: 0.30
+    per_pupil_mm: 0.25       # strength per mm of pupil below pupil_ref_mm
+    per_distance_mm: 0.07    # strength per mm of working-distance error
+    per_decentration_mm: 0.28
+    max_strength: 0.95
+
+  pupil_crop:
+    start_mm: 3.5            # the useful field shrinks below this pupil diameter
+    radius_loss_per_mm: 0.32
+    min_radius_frac: 0.35
+    shift_per_mm: 0.10       # the crop follows the decentration
+    edge_frac: 0.06
+
+  crescent:
+    gain_per_mm: 0.22
+    max_gain: 0.50
+    shift_per_mm: 0.18       # how far the unaffected disc moves away from the crescent
+    edge_frac: 0.25
+    color: [1.0, 0.62, 0.28]
+
+  reflex:
+    gain_per_distance_mm: 0.025
+    gain_per_decentration_mm: 0.06
+    max_gain: 0.55
+    sigma_frac: 0.38
+    offset_per_mm: 0.18
+    color: [0.95, 0.95, 1.0]
+
+  defocus:
+    dead_zone_mm: 0.2
+    radius_per_mm: 0.012     # blur disc radius per mm of working-distance error
+
+  illumination:
+    gradient_per_mm: 0.22
+    gradient_per_distance_mm: 0.03
+    max_gradient: 0.75
+    field_per_mm: 0.10       # amplitude of the random low-frequency field
+    max_field: 0.40
+    field_cells: 4
+
+  blink:
+    edge_frac: 0.06
+    curvature: 0.30          # the lid margin is arched: it sits higher at the centre
+    color: [0.10, 0.045, 0.03]
+
+  motion:
+    length_per_mm: 0.10      # blur length per mm of relative motion during the exposure
+
+  # Media opacity (cataract-like veil). Added for the per-cause sampling; INITIAL
+  # ASSUMPTIONS, calibrated in calibrated.yaml.
+  opacity:
+    veil_max: 0.70           # share of the image replaced by scattered light at opacity 1
+    veil_cells: 8            # spatial scale of the scatter (cells per side)
+    glow_share: 0.35         # part of the scattered light that is a uniform glow
+    glow_color: [0.95, 0.92, 0.85]
+    desaturation_max: 0.60
+    absorption_max: 0.25
+
+# Level sampling. Ranges are magnitudes; directions and signs are drawn uniformly.
+severity:
+  mild:
+    delta_mm: [0.0, 0.5]
+    distance_mm: [0.0, 1.0]
+    theta_deg: [0.0, 2.0]
+    pupil_mm: [4.5, 7.0]
+    blink_probability: 0.0
+    blink: [0.05, 0.15]
+    motion_speed_mm_s: [0.0, 2.0]
+    exposure_ms: [20.0, 40.0]
+    shot_noise: [0.0, 0.0005]
+    read_noise: [0.0, 0.003]
+    jpeg_quality: [85, 98]
+  moderate:
+    delta_mm: [0.5, 1.5]
+    distance_mm: [1.0, 3.0]
+    theta_deg: [2.0, 6.0]
+    pupil_mm: [3.5, 5.0]
+    blink_probability: 0.2
+    blink: [0.1, 0.3]
+    motion_speed_mm_s: [2.0, 6.0]
+    exposure_ms: [20.0, 40.0]
+    shot_noise: [0.0005, 0.002]
+    read_noise: [0.003, 0.008]
+    jpeg_quality: [60, 85]
+  severe:
+    delta_mm: [1.5, 3.0]
+    distance_mm: [3.0, 6.0]
+    theta_deg: [6.0, 12.0]
+    pupil_mm: [2.0, 3.5]
+    blink_probability: 0.4
+    # Capped on purpose: a closed eye would carry a diagnostic label with no evidence.
+    blink: [0.3, 0.7]
+    motion_speed_mm_s: [6.0, 15.0]
+    exposure_ms: [20.0, 50.0]
+    shot_noise: [0.002, 0.006]
+    read_noise: [0.008, 0.02]
+    jpeg_quality: [30, 60]

@@ -1,0 +1,129 @@
+# retdeg, configuration for training: calibrated against real EyePACS train images.
+#
+# Each image gets 1 to 3 causes; each cause drives all its effects together in `degrade`, and
+# the level is the intensity of the causes, not how many are stacked. Calibration target: the
+# quantiles 10/25/50/75/90 of the quality descriptors of train Usable (moderate) and Reject
+# (severe) images; metric, the mean over descriptors of the normalised Wasserstein distance
+# (scripts/calibrate_retdeg.py, docs/retdeg_configs.md).
+#
+# Sensor noise is mostly luminance (chroma at 30% of its amplitude), with a grain of about
+# 0.85 px, added before JPEG; underexposure amplifies it by 1/gain, capped at 4x. Its amplitude
+# was set on the calibration sample (shot and read ranges x0.2). The moderate level is scaled
+# by alpha = 0.3 and the levels are ordered by intensity, cause by cause
+# (scripts/order_levels.py). The lid is out of focus with a reddish-to-dark gradient.
+# This file is frozen: a change means a new calibration.
+model:
+  # Tilt contributes to decentration: effective offset = delta + theta * theta_to_mm.
+  theta_to_mm: 0.12
+  decentration_tolerance_mm: 0.3
+
+  vignetting:
+    pupil_ref_mm: 4.5        # darkening starts below this pupil diameter
+    radius_frac: 0.75        # where the darkening ramp is centred
+    width_frac: 0.30
+    per_pupil_mm: 0.25       # strength per mm of pupil below pupil_ref_mm
+    per_distance_mm: 0.07    # strength per mm of working-distance error
+    per_decentration_mm: 0.18    # calibration r2: was 0.28
+    max_strength: 0.70           # calibration r2: was 0.95
+
+  pupil_crop:
+    start_mm: 3.5            # the useful field shrinks below this pupil diameter
+    radius_loss_per_mm: 0.18     # calibration r2: was 0.32
+    min_radius_frac: 0.60        # calibration r2: was 0.35
+    shift_per_mm: 0.10       # the crop follows the decentration
+    edge_frac: 0.06
+
+  crescent:
+    gain_per_mm: 0.32
+    max_gain: 0.70               # calibration r2: was 0.50
+    shift_per_mm: 0.18       # how far the unaffected disc moves away from the crescent
+    edge_frac: 0.25
+    color: [0.85, 0.90, 1.0]     # calibration r2: was [1.0, 0.62, 0.28]; real crescents are whitish or bluish
+
+  reflex:
+    gain_per_distance_mm: 0.025
+    gain_per_decentration_mm: 0.06
+    max_gain: 0.55
+    sigma_frac: 0.38
+    offset_per_mm: 0.18
+    color: [0.95, 0.95, 1.0]
+
+  defocus:
+    dead_zone_mm: 0.2
+    radius_per_mm: 0.012     # blur disc radius per mm of working-distance error
+
+  illumination:
+    gradient_per_mm: 0.22
+    gradient_per_distance_mm: 0.03
+    max_gradient: 0.50           # calibration r2: was 0.75
+    field_per_mm: 0.10       # amplitude of the random low-frequency field
+    max_field: 0.40
+    field_cells: 4
+
+  blink:
+    edge_frac: 0.16          # the lid is far out of focus
+    curvature: 0.30          # the lid margin is arched: it sits higher at the centre
+    color: [0.06, 0.025, 0.02]       # deep in the lid
+    edge_color: [0.30, 0.12, 0.08]   # lit, slightly reddish skin at the margin
+    depth_frac: 0.25                 # how fast the lid darkens away from its margin
+
+  motion:
+    length_per_mm: 0.10      # blur length per mm of relative motion during the exposure
+
+  # Sensor noise as a camera produces it: born on the Bayer sensor, interpolated by
+  # demosaicing and smoothed in camera, so mostly luminance with grain over a pixel.
+  noise:
+    sigma_px: 0.85           # grain, Gaussian sigma in pixels at a 256 px field radius
+    chroma_share: 0.30       # chroma amplitude relative to luminance
+    max_amplification: 4.0   # physical limit of the noise gain under underexposure
+
+  opacity:
+    veil_max: 0.70           # share of the image replaced by scattered light at opacity 1
+    veil_cells: 8            # spatial scale of the scatter (cells per side)
+    glow_share: 0.35         # part of the scattered light that is a uniform glow
+    glow_color: [0.95, 0.92, 0.85]
+    desaturation_max: 0.60
+    absorption_max: 0.25
+
+
+# Values of the causes that are not drawn for an image.
+nominal:
+  pupil_mm: 7.0
+  exposure_ms: 30.0
+
+severity:
+  mild:
+    n_causes: [0.7, 0.3, 0.0]   # probability of 1, 2 or 3 causes
+    jpeg_quality: [85, 98]
+    causes:
+      pose: {weight: 1.0, delta_mm: [0.0, 0.6], theta_deg: [0.0, 2.0], distance_mm: [0.0, 1.0]}
+      pupil: {weight: 0.6, pupil_mm: [4.0, 6.0]}
+      blink: {weight: 0.2, blink: [0.05, 0.15]}
+      motion: {weight: 0.5, motion_speed_mm_s: [1.0, 4.0]}
+      focus: {weight: 1.0, focus_error_mm: [0.5, 1.5]}
+      exposure: {weight: 0.8, exposure_gain: [0.75, 1.15], shot_noise: [0, 0.0001], read_noise: [0, 0.0006]}   # shot/read ranges x0.2 (noise sweep on the calibration sample)
+      opacity: {weight: 0.5, opacity: [0.05, 0.20]}
+  moderate:
+    # alpha = 0.3, ordered above mild, cause by cause (scripts/order_levels.py)
+    n_causes: [0.5, 0.4, 0.1]
+    jpeg_quality: [85.0, 85.0]
+    causes:
+      pose: {weight: 1.6, delta_mm: [0.6, 0.66], theta_deg: [2.0, 2.0], distance_mm: [1.0, 1.0]}
+      pupil: {weight: 0.5, pupil_mm: [4.0, 4.0]}
+      blink: {weight: 0.15, blink: [0.15, 0.15]}
+      motion: {weight: 0.6, motion_speed_mm_s: [4.0, 4.0]}
+      focus: {weight: 1.2, focus_error_mm: [1.5, 1.5]}
+      exposure: {weight: 0.8, exposure_gain: [0.65, 1.15], shot_noise: [0.0001, 0.0001], read_noise: [0.0006, 0.0006]}
+      opacity: {weight: 0.4, opacity: [0.2, 0.2]}
+  severe:
+    # ordered above moderate (scripts/order_levels.py)
+    n_causes: [0.3, 0.45, 0.25]
+    jpeg_quality: [55.0, 85.0]
+    causes:
+      pose: {weight: 0.8, delta_mm: [1.5, 3.0], theta_deg: [4.0, 10.0], distance_mm: [1.5, 4.0]}
+      pupil: {weight: 0.8, pupil_mm: [2.8, 3.8]}
+      blink: {weight: 0.15, blink: [0.2, 0.45]}
+      motion: {weight: 0.8, motion_speed_mm_s: [8.0, 18.0]}
+      focus: {weight: 1.5, focus_error_mm: [4.0, 7.0]}
+      exposure: {weight: 1.6, exposure_gain: [0.12, 0.55], shot_noise: [0.0001, 0.0004], read_noise: [0.0006, 0.0012]}
+      opacity: {weight: 0.6, opacity: [0.3, 0.7]}

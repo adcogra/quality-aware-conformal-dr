@@ -1,0 +1,11 @@
+analysis_status,eyeq,status,n,total
+added after test opening; exploratory,all,fallback_bbox,91,12142
+added after test opening; exploratory,all,fallback_full,5,12142
+added after test opening; exploratory,Good,fallback_bbox,0,4918
+added after test opening; exploratory,Good,fallback_full,0,4918
+added after test opening; exploratory,Usable,fallback_bbox,13,1893
+added after test opening; exploratory,Usable,fallback_full,0,1893
+added after test opening; exploratory,Reject,fallback_bbox,47,1645
+added after test opening; exploratory,Reject,fallback_full,5,1645
+added after test opening; exploratory,no EyeQ,fallback_bbox,31,3686
+added after test opening; exploratory,no EyeQ,fallback_full,0,3686

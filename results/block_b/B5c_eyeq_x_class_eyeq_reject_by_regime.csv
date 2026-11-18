@@ -1,0 +1,10 @@
+analysis_status,ensemble,regime,variant,subset,missed_referable_rate,n_images
+added after test opening; exploratory,core,a,mondrian_eyeq_x_class,EyeQ Reject,0.08571428571428572,1645
+added after test opening; exploratory,core,b,mondrian_eyeq_x_class,EyeQ Reject,0.08351648351648351,1645
+added after test opening; exploratory,core,c,mondrian_eyeq_x_class,EyeQ Reject,0.08791208791208792,1645
+added after test opening; exploratory,s2,a,mondrian_eyeq_x_class,EyeQ Reject,0.0945054945054945,1645
+added after test opening; exploratory,s2,b,mondrian_eyeq_x_class,EyeQ Reject,0.07912087912087912,1645
+added after test opening; exploratory,s2,c,mondrian_eyeq_x_class,EyeQ Reject,0.0967032967032967,1645
+added after test opening; exploratory,s3,a,mondrian_eyeq_x_class,EyeQ Reject,0.07692307692307693,1645
+added after test opening; exploratory,s3,b,mondrian_eyeq_x_class,EyeQ Reject,0.08571428571428572,1645
+added after test opening; exploratory,s3,c,mondrian_eyeq_x_class,EyeQ Reject,0.08791208791208792,1645

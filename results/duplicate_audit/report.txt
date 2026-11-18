@@ -1,0 +1,11 @@
+thresholds: cells >= 14, inliers >= 20; strict rebuild at 16 cells
+limits: at most 3 patients and 12 images per component
+final components: 525
+patients merged: 1056 (in groups of 2 or more)
+component sizes (patients): {2: 519, 3: 6}
+component sizes (images): {4: 519, 6: 6}
+largest: 3 patients, 6 images
+components spanning partitions (proposal): 299
+components over the limits before the rule: 3; still over after it (not merged): 1
+worst quality of merged patients: {'no_eyeq': 573, 'Good': 304, 'Usable': 128, 'Reject': 51}
+worst quality of patients in rule-affected components: {'Reject': 16, 'no_eyeq': 10}

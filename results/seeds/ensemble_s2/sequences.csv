@@ -1,0 +1,50 @@
+family,contrast,order,criterion,low_95,high_95,met,confirmatory,accepted,includes_090_95_descriptive,p_bootstrap,rank,adjusted_level,low_adjusted,high_adjusted,met_adjusted
+H1 (fixed sequence),b-a Usable+Reject (gain),1.0,lower_gt 0.0,-0.002597738425738466,0.0060911123308816165,False,True,False,,,,,,,
+H1 (fixed sequence),b-a Good (non-inferiority),2.0,lower_gt -0.01,0.0005397210962796386,0.006785420371000886,True,False,False,,,,,,,
+H1 (fixed sequence),c-a Usable+Reject (gain),3.0,lower_gt 0.0,-0.0063751185645489344,0.0033046881203376314,False,False,False,,,,,,,
+H1 (fixed sequence),c-a Good (non-inferiority),4.0,lower_gt -0.01,-0.0029330529044996234,0.0050559620204107735,True,False,False,,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime a, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8237709399636395,0.8615752160341565,True,True,True,False,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime a, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8826769070607099,0.9133938992419505,True,True,True,True,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime a, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8796184493538313,0.9103097993622892,True,True,True,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime a, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.887699549935494,0.9159112548988663,False,True,False,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime a, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.9013097123768897,0.928094079926271,True,False,False,False,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime a, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8837188160676533,0.9127138174918061,True,False,False,True,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime a, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8153011894056581,0.8654211323558834,True,True,True,False,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime a, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8789798098220574,0.9258160564662891,True,True,True,True,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime a, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8728904430238481,0.919976757139628,True,True,True,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime a, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8933033886158885,0.9206369504323468,False,True,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime a, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8761835365329821,0.924732975997183,True,False,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime a, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8783838918671933,0.9205209747971038,True,False,False,True,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime b, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8157489104634422,0.8525502990374041,True,True,True,False,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime b, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8880478517844965,0.9183551321080918,True,True,True,True,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime b, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8784910567994125,0.9099179227032466,True,True,True,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime b, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8846627455655532,0.914200708924625,False,True,False,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime b, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8874911517368276,0.9168731530855133,True,False,False,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime b, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8866391123455651,0.91557688744074,True,False,False,True,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime b, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8053894098034049,0.8560657186126054,True,True,True,False,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime b, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8717412878282895,0.9293633014806484,True,True,True,True,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime b, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8655203718907605,0.9197699115044248,False,True,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime b, secondary regime)",H3a marginal,1.0,upper_lt 0.9,0.8907159087558807,0.9187984848198866,False,True,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime b, secondary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8726336965213914,0.9237812137049942,True,False,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime b, secondary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8765929566086688,0.9198819639572542,True,False,False,True,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime c, primary regime)",H3a marginal,1.0,upper_lt 0.9,0.8204477615452935,0.8578721555191284,True,True,True,False,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime c, primary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8853956458218899,0.9172949093900029,True,True,True,True,,,,,,
+"H3 LAC, primary (conditional on calib_C; regime c, primary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.881626807017013,0.9136907798833819,True,True,True,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime c, primary regime)",H3a marginal,1.0,upper_lt 0.9,0.8900758788363831,0.9189516614950243,False,True,False,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime c, primary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8921383707434745,0.920510107446201,True,False,False,True,,,,,,
+"H3 APS, secondary (conditional on calib_C; regime c, primary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8868980603188922,0.9160676358249447,True,False,False,True,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime c, primary regime)",H3a marginal,1.0,upper_lt 0.9,0.8158979864783616,0.8628615741707646,True,True,True,False,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime c, primary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8721935805950939,0.9323879861081336,True,True,True,True,,,,,,
+"H3 LAC, primary (calib_C resampled, secondary; regime c, primary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8654140888278128,0.9244988625284367,False,True,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime c, primary regime)",H3a marginal,1.0,upper_lt 0.9,0.8915941633433456,0.920124215256278,False,True,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime c, primary regime)",H3b mondrian_eyeq,2.0,lower_ge 0.87,0.8736994420455061,0.9237871300386118,True,False,False,True,,,,,,
+"H3 APS, secondary (calib_C resampled, secondary; regime c, primary regime)",H3c mondrian_pred,3.0,lower_ge 0.87,0.8768376837074059,0.9192860634126482,True,False,False,True,,,,,,
+"H2 (regime a, secondary regime)",real (EyeQ),,lower_gt 0.0,0.3028370393371517,0.3450305707774441,,,True,,0.0,1.0,0.9833333333333333,0.2984392293249964,0.3491808911866189,True
+"H2 (regime a, secondary regime)",synthetic (level),,lower_gt 0.0,0.3790284438919569,0.40533083121887403,,,True,,0.0,2.0,0.975,0.3776400979885715,0.40686096666880034,True
+"H2 (regime a, secondary regime)",epistemic minus aleatoric (EyeQ),,lower_gt 0.0,-0.07561402085909459,-0.05846610508632884,,,False,,1.0,3.0,0.95,-0.07561402085909459,-0.05846610508632884,False
+"H2 (regime b, secondary regime)",real (EyeQ),,lower_gt 0.0,0.32037951116077196,0.36129529999040155,,,True,,0.0,1.0,0.9833333333333333,0.3160927684055868,0.3656151386162512,True
+"H2 (regime b, secondary regime)",synthetic (level),,lower_gt 0.0,0.291588470645936,0.3228351653874968,,,True,,0.0,2.0,0.975,0.2900883634379922,0.3254164080164505,True
+"H2 (regime b, secondary regime)",epistemic minus aleatoric (EyeQ),,lower_gt 0.0,-0.05999809748685142,-0.03987771380311844,,,False,,1.0,3.0,0.95,-0.05999809748685142,-0.03987771380311844,False
+"H2 (regime c, primary)",real (EyeQ),,lower_gt 0.0,0.1508211653575302,0.19509696383842598,,,True,,0.0,1.0,0.9833333333333333,0.14692602125603726,0.20140377021906042,True
+"H2 (regime c, primary)",synthetic (level),,lower_gt 0.0,0.1711519792034135,0.19988482171940644,,,True,,0.0,2.0,0.975,0.16917554148823288,0.201969403441323,True
+"H2 (regime c, primary)",epistemic minus aleatoric (EyeQ),,lower_gt 0.0,-0.2035861944198108,-0.17248447941870265,,,False,,1.0,3.0,0.95,-0.2035861944198108,-0.17248447941870265,False

@@ -1,0 +1,35 @@
+# Duplicate audit, version 2 (scripts/audit_duplicates_v2.py).
+defaults:
+  - machine: example
+  - _self_
+
+debug: false
+mode: calibrate  # calibrate (train only), then audit
+seed: 20261107
+workers: 32
+eyepacs_records: ${machine.output_root}/preprocessed/eyepacs_512/records.csv
+messidor2_records: ${machine.output_root}/preprocessed/messidor2_512/records.csv
+# v3: keypoints on the vessel map, bright spots removed; v2 kept for reference.
+output_dir: ${machine.output_root}/audit/duplicates_v3
+# Pairs version 2 confirmed; its left-right train pairs are negatives for the calibration.
+confirmed_v2: ${machine.output_root}/audit/duplicates_v2/confirmed_pairs_v2.csv
+# From the discarded version 1, kept in its summary.
+hard_pairs_v1: ${machine.output_root}/audit/duplicates/summary_v1/hard_pairs_v1.csv
+eyepacs_messidor2_v1: ${machine.output_root}/audit/duplicates/summary_v1/eyepacs_messidor2_pairs_r095.csv
+calibration:
+  positives: 400
+  same_patient: 400
+  hard_pairs: 600
+neighbours: 20  # per stage-1 descriptor; candidates are the union
+cnn_backbone: convnext_tiny.fb_in22k_ft_in1k
+device: cpu  # cuda for the embeddings when a GPU is assigned (90k images take ~1 h on 32 CPUs)
+# Version 3, decided from the train calibration: at 14 cells and 20
+# inliers, 96.0% of realistic positives, 1.3% of version 2's left-right pairs of different
+# patients (camera artefacts), 0% of both eyes of a patient. Links only group patients.
+min_cells: 14
+min_inliers: 20
+grid_pairs: 60
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/audit_duplicates_v2/${now:%Y%m%d_%H%M%S}

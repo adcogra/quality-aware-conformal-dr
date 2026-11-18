@@ -1,0 +1,30 @@
+# retdeg calibration against real train images (scripts/calibrate_retdeg.py). Train only.
+defaults:
+  - machine: example
+  - _self_
+
+debug: false
+seed: 20261107
+records: ${machine.output_root}/preprocessed/eyepacs_512/records.csv
+# Frozen partitions; only train is read.
+partitions: ${machine.splits_dir}/eyepacs_partitions.csv
+# Partitions are frozen, so nobody needs excluding; kept for sensitivity runs.
+exclude_patients: null
+per_stratum: 600
+# calibration: the first 600 per stratum; validation: the next 600 (disjoint), train only.
+split: calibration
+size: 512
+batch: 32
+grid_images: 10
+# List of alphas for the moderate-level sweep; null for a normal run.
+alpha_sweep: null
+# Sensor-noise amplitude: a factor applied to every shot/read range, or a list to sweep.
+noise_scale: null
+noise_sweep: null
+# A packaged name (calibrated, default, pose_stress) or a path to a candidate file.
+retdeg_config: calibrated
+output_dir: ${machine.output_root}/calibration/retdeg_${now:%Y%m%d_%H%M%S}
+
+hydra:
+  run:
+    dir: ${machine.output_root}/hydra/calibrate_retdeg/${now:%Y%m%d_%H%M%S}

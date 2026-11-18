@@ -1,0 +1,44 @@
+{
+ "analysis_status": "added after test opening; exploratory",
+ "commit": "f32da806cae8004b6c4a4abbec6103d78663292f",
+ "image_tag": "retdx:225825b12515-57d5e6cc",
+ "seed": 20261117,
+ "n_boot": 2000,
+ "reps": 500,
+ "seconds": {
+  "B5": 190.6,
+  "B4": 24.1
+ },
+ "B5": {
+  "b_rows": 27,
+  "c_rows": 9,
+  "d_checks": 40,
+  "d_diagnosis": {
+   "logit_precision": [
+    {
+     "file": "c__test.csv",
+     "values": 60710,
+     "max_significant_digits": 9,
+     "values_not_shortest_float32_text": 0
+    },
+    {
+     "file": "c__test_good_at_severe.csv",
+     "values": 24590,
+     "max_significant_digits": 9,
+     "values_not_shortest_float32_text": 0
+    }
+   ],
+   "max_abs_diff_by_logit_dtype": {
+    "float64": 1.9693102054629819e-07,
+    "float32": 0.0
+   },
+   "dtype_used": "float32",
+   "tolerance": 1e-06
+  },
+  "d_table2_reproduced_within_1e-6": true,
+  "d_without_temperature_computed": true
+ },
+ "B4": {
+  "reps": 500
+ }
+}
