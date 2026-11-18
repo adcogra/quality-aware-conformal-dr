@@ -6,9 +6,9 @@ __pycache__/
 .ruff_cache/
 
 # Data and outputs never go into the repository
-data/
-outputs/
-mlruns/
+/data/
+/outputs/
+/mlruns/
 *.pt
 *.ckpt
 

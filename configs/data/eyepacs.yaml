@@ -1,0 +1,8 @@
+# Frozen EyePACS partitions. The hash is checked at start-up.
+manifest: ${machine.splits_dir}/eyepacs_manifest.csv
+manifest_sha256: 71a656a588917c4a402943787f978279b3ca1e18604ca954bf8bfb20f3ea4708
+records: ${machine.output_root}/preprocessed/eyepacs_512/records.csv
+image_root: null
+partition_column: partition
+train: train
+val: val
