@@ -1,7 +1,7 @@
 {
-  "title": "Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening (code)",
+  "title": "Code for: Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening",
   "upload_type": "software",
-  "description": "Code, pre-registered analysis plan (Spanish original with an unofficial English translation and a timeline) and aggregated results of a study on the robustness and uncertainty of a referable diabetic retinopathy classifier under acquisition degradations. Includes retdeg, a calibrated, cause-driven simulator of fundus acquisition degradations. No images, labels, model weights or per-image predictions are included; the datasets must be obtained from their official sources.",
+  "description": "<p>Code, pre-registered analysis plan and aggregated results of the paper <em>Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening</em> (submitted to the IEEE Journal of Biomedical and Health Informatics). Includes retdeg, a calibrated, cause-driven simulator of fundus acquisition degradations; the training and evaluation code; the analysis plan frozen before the test set was opened; patient-level partitions and the duplicate audit; and the scripts that produce the tables and figures of the paper and its supplementary material. No images, labels, model weights or per-image predictions are included; the datasets must be obtained from their providers.</p><p>Funding: Agencia Estatal de Investigación, project PID2024-161597OA-I00 (FOMENT).</p>",
   "creators": [
     {
       "name": "Colomer, Adrián",
@@ -11,27 +11,18 @@
     {
       "name": "Antón, Alfonso",
       "orcid": "0000-0001-8849-4129",
-      "affiliation": "Institut Català de la Retina, Barcelona; Department of Ophthalmology, Universitat Internacional de Catalunya, Barcelona"
+      "affiliation": "Institut Català de la Retina; Universitat Internacional de Catalunya"
     }
   ],
-  "license": "MIT",
+  "license": "mit",
   "access_right": "open",
   "version": "1.0.0",
   "keywords": [
-    "diabetic retinopathy",
     "conformal prediction",
+    "diabetic retinopathy",
     "image quality",
     "uncertainty quantification",
-    "data augmentation",
-    "fundus photography",
-    "pre-registration"
+    "deep ensembles"
   ],
-  "notes": "Code under the MIT licence; preregistration/, results/ and data_splits/ under CC BY 4.0 (see LICENSE-data.md).",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/adcogra/quality-aware-conformal-dr",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    }
-  ]
+  "notes": "Funding: Agencia Estatal de Investigación (AEI), project PID2024-161597OA-I00 (FOMENT). Code under the MIT licence; preregistration/, results/ and data_splits/ under CC BY 4.0 (see LICENSE-data.md)."
 }

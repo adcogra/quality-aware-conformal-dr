@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this code, retdeg or the results, please cite the paper and this repository."
-title: "Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening (code)"
+message: "If you use this code, retdeg or the results, please cite the paper (preferred citation) and this repository."
+title: "Code for: Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening"
+type: software
 version: 1.0.0
+# doi: DOI_PENDING (Zenodo concept DOI, added after the first release is archived)
 # date-released: set on the day of the release
 license: MIT
 repository-code: "https://github.com/adcogra/quality-aware-conformal-dr"
+url: "https://github.com/adcogra/quality-aware-conformal-dr"
 keywords:
-  - diabetic retinopathy
   - conformal prediction
+  - diabetic retinopathy
   - image quality
   - uncertainty quantification
-  - data augmentation
-  - fundus photography
-  - pre-registration
+  - deep ensembles
 authors:
   - family-names: Colomer
     given-names: Adrián
@@ -21,4 +22,19 @@ authors:
   - family-names: Antón
     given-names: Alfonso
     orcid: "https://orcid.org/0000-0001-8849-4129"
-    affiliation: "Institut Català de la Retina, Barcelona; Department of Ophthalmology, Universitat Internacional de Catalunya, Barcelona"
+    affiliation: "Institut Català de la Retina; Universitat Internacional de Catalunya"
+preferred-citation:
+  type: article
+  title: "Coverage That Fails Silently: Quality- and Class-Conditional Conformal Prediction for Diabetic Retinopathy Screening"
+  journal: "IEEE Journal of Biomedical and Health Informatics"
+  status: submitted
+  notes: "Under review."
+  authors:
+    - family-names: Colomer
+      given-names: Adrián
+      orcid: "https://orcid.org/0000-0002-7616-6029"
+      affiliation: "HUMAN-tech, Universitat Politècnica de València"
+    - family-names: Antón
+      given-names: Alfonso
+      orcid: "https://orcid.org/0000-0001-8849-4129"
+      affiliation: "Institut Català de la Retina; Universitat Internacional de Catalunya"
