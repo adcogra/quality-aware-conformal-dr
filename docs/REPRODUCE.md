@@ -52,7 +52,7 @@ used directly, or regenerated with steps 3-4 below, which require a GPU for the 
 | 13 | `scripts/train.py ensemble_seeds=[...] mc_dropout_seed=...` for two extra seed sets, `scripts/evaluate.py` on each, `scripts/seed_dispersion.py`, `scripts/combined_seeds.py` | Seed extension (secondary) |
 | 14 | `scripts/coverage_by_class.py`, `scripts/describe_member_agreement.py`, `scripts/block_b.py` | Coverage by class, member agreement at the severe level, and the exploratory analyses of block B |
 | 15 | `scripts/make_paper_figures.py` | Table I and Table II of the paper, and the evaluation figures and tables of `results/paper_figures/` |
-| 15b | `paper/fig1_retdeg.py`, `paper/fig2_fig3.py`, `paper/supp_tables_s1_s2_s5_s9_s10_s15_s17.py`, `paper/supp_tables_s6_s19_table3.py` | Figures 1-3, Table III and the supplementary tables of the manuscript (section 4) |
+| 15b | `paper/fig1_retdeg.py`, `paper/fig2_fig3.py`, `paper/supp_tables_s1_s2_s5_s9_s10_s15_s17.py`, `paper/supp_tables_s6_s19_table3.py`, `paper/supp_table_s20.py` | Figures 1-3, Table III and the supplementary tables of the manuscript (section 4) |
 | 16 | `scripts/verify_phase4.py`, `scripts/verify_h4.py` | Independent verification of the confirmatory results, Messidor-2 and H4 (written without the evaluation code) |
 
 The seeds are fixed in the configurations and scripts: ensemble seeds in `configs/train.yaml`, evaluation seed
@@ -98,6 +98,7 @@ and write to `paper/figures/` and `paper/tables/` (LaTeX rows in JSON, keyed by 
 | S17, Messidor-2 | `paper/supp_tables_s1_s2_s5_s9_s10_s15_s17.py` (`mess`) | `results/test_evaluation/external.csv` |
 | S18, quality head on real and degraded images (B7) | `paper/supp_tables_s6_s19_table3.py` (`qhead`) | `results/block_b/B7_quality_head_on_degraded.csv` |
 | S19, grade distribution (B8b) | same script (`grades`) | `results/block_b/B8b_grades.csv` |
+| S20, clinical assessment of `retdeg` realism and gradability | `python paper/supp_table_s20.py` (protocol in `docs/clinical_assessment_protocol.md`) | `results/clinical_assessment/assessment_summary.csv`, `gradability_summary.csv` (aggregated counts only) |
 
 ### Other results
 

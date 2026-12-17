@@ -1,0 +1,7 @@
+level,doubtful,no,yes
+mild,0,0,10
+moderate,4,0,6
+real_Good,0,0,2
+real_Reject,0,1,1
+real_Usable,0,0,2
+severe,2,4,4

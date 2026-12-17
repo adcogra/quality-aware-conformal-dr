@@ -1,0 +1,7 @@
+group,n,realistic_yes,realistic_no,gradable_yes,gradable_doubtful,gradable_no
+mild,10,10,0,10,0,0
+moderate,10,10,0,6,4,0
+severe,10,10,0,4,2,4
+real_Good,2,2,0,2,0,0
+real_Usable,2,2,0,2,0,0
+real_Reject,2,2,0,1,0,1

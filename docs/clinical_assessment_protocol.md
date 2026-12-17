@@ -1,15 +1,17 @@
 # Clinical assessment of retdeg realism: protocol
 
 An ophthalmologist rated whether `retdeg` degradations look like real fundus photographs. This file describes the
-protocol only. The rating material itself (images derived from EyePACS and the answer key) is not distributed,
-because it contains EyePACS images.
+protocol. The rating material itself (images derived from EyePACS and the answer key) and the per-image ratings are
+not distributed, because the material contains EyePACS images. The aggregated counts are in
+`results/clinical_assessment/` and Supplementary Table S20 is produced by `paper/supp_table_s20.py`.
 
 ## Composition of the material
 
 - **Simulated images:** made from real Good images of the EyePACS **train** partition, with the frozen training
   configuration (`calibrated`) and the training sampling, truncation included:
   - one image per level and cause (3 levels x 7 causes), each cause forced alone;
-  - a number of images per level drawn as in training, with 1 to 3 causes.
+  - three images per level drawn as in training, with 1 to 3 causes;
+  - 30 simulated images in all (10 per level).
 - **Blind real controls:** 2 Good, 2 Usable and 2 Reject images of train, mixed in.
 - **Order:** all images are shuffled and numbered E01, E02, ...; the key is kept apart from the material.
 - **Familiarisation page first:** real train images of each quality stratum, without any label, different from
